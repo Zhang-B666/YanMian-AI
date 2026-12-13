@@ -27,9 +27,25 @@ dest=$(sudo -n mktemp -d "$root/ym-$(date +%Y%m%d%H%M%S)-XXXXXX")
 echo "Building $dest"
 sudo chmod 755 "$dest"
 sudo tar --no-same-owner -xzf "$archive" --strip-components=1 -C "$dest"
-for file in frontend/package-lock.json backend/requirements-lock.txt; do
-    diff -q --strip-trailing-cr "$old/$file" "$dest/$file"
-done
+diff -q --strip-trailing-cr "$old/frontend/package-lock.json" "$dest/frontend/package-lock.json"
+# Earlier hosted builds installed template packages without listing them.
+# Check new/changed pins against the actual environment, without mutating it.
+"$root/venv/bin/python" - "$old" "$dest" <<'PY'
+from importlib.metadata import version
+from pathlib import Path
+import sys
+
+def pins(directory):
+    lines = (Path(directory) / 'backend/requirements-lock.txt').read_text().splitlines()
+    return {line.strip() for line in lines if line.strip() and not line.startswith('#')}
+
+for pin in sorted(pins(sys.argv[2]) - pins(sys.argv[1])):
+    name, required = pin.split('==')
+    installed = version(name)
+    if installed != required:
+        raise SystemExit(f'{pin} required, found {installed}')
+    print(f'Confirmed {pin}')
+PY
 sudo ln -s "$root/models" "$dest/backend/models"
 sudo cp -a --reflink=auto "$old/frontend/node_modules" "$dest/frontend/"
 cd "$dest/frontend"
