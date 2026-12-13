@@ -26,7 +26,7 @@ fi
 dest=$(sudo -n mktemp -d "$root/ym-$(date +%Y%m%d%H%M%S)-XXXXXX")
 echo "Building $dest"
 sudo chmod 755 "$dest"
-sudo tar --no-same-owner xzf "$archive" --strip-components=1 -C "$dest"
+sudo tar --no-same-owner -xzf "$archive" --strip-components=1 -C "$dest"
 for file in frontend/package-lock.json backend/requirements-lock.txt; do
     diff -q --strip-trailing-cr "$old/$file" "$dest/$file"
 done
