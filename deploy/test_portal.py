@@ -76,6 +76,25 @@ def test():
             assert r.status_code == 200, r.text
         sid = r.json()["id"]
         assert a.get("/api/history").json()[0]["id"] == sid
+        with patch.object(
+            agents,
+            "judge",
+            AsyncMock(
+                return_value={
+                    "quality": "solid",
+                    "criterion_met": True,
+                    "bluff_detected": False,
+                    "retry_feedback": "反馈",
+                }
+            ),
+        ):
+            result = a.post(
+                "/api/practice/drills",
+                headers=head,
+                json={"question": "问题", "category": "自选题目", "answer": "回答"},
+            )
+            assert result.status_code == 200, result.text
+            attempt_id = result.json()["id"]
         a.cookies.clear()
         assert join(code, "student").status_code == 303
         assert a.get("/api/history").json() == []
@@ -86,6 +105,8 @@ def test():
         )
         assert a.get("/api/report/" + sid).status_code == 404
         assert a.get("/api/practice").json()["items"] == []
+        assert a.get("/api/practice/drills").json()["items"] == []
+        a.delete("/api/practice/drills/" + attempt_id, headers=head)
         a.delete("/api/session/" + sid, headers=head)
         assert (
             a.post("/account", headers=head, data={"action": "invite"}).status_code
@@ -96,6 +117,7 @@ def test():
         assert join(code, "again").status_code == 200 and not a.cookies
         assert join("bootstrap", "other").status_code == 200 and not a.cookies
         a.cookies.set(hosted.COOKIE, admin)
+        assert a.get("/api/practice/drills").json()["items"][0]["id"] == attempt_id
         assert a.get("/api/history").json()[0]["id"] == sid
         a.post("/account", headers=head, data={"action": "disable", "uid": 2})
         a.cookies.clear()

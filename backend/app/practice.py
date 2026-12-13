@@ -46,7 +46,7 @@ def cards(sid, school, major, ended, report, history, attempts, today):
         if not answered:
             continue
         previous = attempts.get((sid, tid), [])
-        if i not in plans and diag["tag"] != "red" and not previous:
+        if i not in plans and diag["tag"] == "green" and not previous:
             continue
         plan = plans.get(i, {})
         yield {

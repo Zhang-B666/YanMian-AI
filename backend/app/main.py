@@ -19,6 +19,7 @@ from . import agents, engine, practice, schools, voice
 from .db import (
     chunks,
     db,
+    drills,
     metadata,
     public,
     public_session,
@@ -99,6 +100,7 @@ async def invalid(req, exc):
 
 def service_error(exc):
     from .budget import DailyLimit
+
     if isinstance(exc, DailyLimit):
         return "今日模型调用次数已达上限，请在北京时间零点后重试。"
     status = getattr(exc, "status_code", None)
@@ -618,3 +620,74 @@ async def retry(data: Retry):
                 )
             )
         return result
+
+
+class DrillAnswer(BaseModel):
+    question: str = Field(min_length=1, max_length=500)
+    answer: str = Field(min_length=1, max_length=3000)
+    category: str = Field(min_length=1, max_length=20)
+
+
+@app.post("/api/practice/drills")
+async def submit_drill(data: DrillAnswer):
+    # Standalone practice never opens an interview or changes its score.
+    phase = {
+        "自我介绍": 1,
+        "专业基础": 2,
+        "英语表达": 3,
+        "报考动机": 5,
+        "自选题目": 2,
+    }.get(data.category)
+    question = mask(data.question.strip())
+    answer = mask(data.answer.strip())
+    if not phase or not question or not answer:
+        raise HTTPException(400, "请选择练习方向并填写题目和回答。")
+    task = dict(question=question, phase=phase, layer=0, anchor=None)
+    try:
+        async with asyncio.timeout(75):
+            critique = await agents.judge(
+                task,
+                answer,
+                [],
+                retry=True,
+                rubric={
+                    "task": data.category,
+                    "criterion": "回应题目核心要求，结合具体事实、例子或推理说明。自我介绍只需简洁清楚，英文题用英语。不要求有科研经历。",
+                },
+            )
+    except Exception as exc:
+        raise HTTPException(502, service_error(exc))
+    record = dict(
+        id=uid(),
+        category=data.category,
+        question=question,
+        answer=answer,
+        created=time(),
+        passed=critique["criterion_met"]
+        and critique["quality"] in ("solid", "honest_limit")
+        and not critique["bluff_detected"],
+        feedback=critique["retry_feedback"] or critique["critique_note"],
+    )
+    async with db.begin() as con:
+        await con.execute(drills.insert().values(sid=record["id"], data=record))
+    return record
+
+
+@app.get("/api/practice/drills")
+async def drill_history(offset: int = 0):
+    async with db.connect() as con:
+        rows = await con.scalars(
+            select(drills.c.data)
+            .order_by(drills.c.seq.desc())
+            .limit(21)
+            .offset(max(0, offset))
+        )
+        items = rows.all()
+    return {"items": items[:20], "more": len(items) > 20}
+
+
+@app.delete("/api/practice/drills/{record_id}")
+async def remove_drill(record_id: str):
+    async with db.begin() as con:
+        await con.execute(drills.delete().where(drills.c.sid == record_id))
+    return {"ok": True}

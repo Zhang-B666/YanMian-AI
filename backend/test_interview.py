@@ -205,6 +205,28 @@ class Preparation(unittest.TestCase):
         self.assertNotIn("event: done", r.text)
         self.assertEqual(before, self.c.get("/api/history").json())
 
+    def test_standalone_drill(self):
+        url = "/api/practice/drills"
+        body = dict(
+            question=engine.opening(),
+            answer="我喜欢概率课 13812345678",
+            category="自我介绍",
+        )
+        with patch.object(
+            agents, "judge", return_value=dict(critique("solid"), criterion_met=True)
+        ) as judge:
+            self.assertEqual(
+                self.c.post(url, json={**body, "answer": "  "}).status_code, 400
+            )
+            row = self.c.post(url, json=body).json()
+            judge.assert_called_once()
+            self.assertNotIn("13812345678", str(judge.call_args))
+        self.assertTrue(row["passed"])
+        self.assertEqual(self.c.get(url).json()["items"], [row])
+        self.assertEqual(self.c.get("/api/history").json(), [])
+        self.assertEqual(self.c.delete(url + "/" + row["id"]).status_code, 200)
+        self.assertEqual(self.c.get(url).json()["items"], [])
+
     def test_demo_origin(self):
         r = self.c.get("/api/history", headers={"origin": "http://127.0.0.1:3001"})
         self.assertEqual(r.status_code, 403)

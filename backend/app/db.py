@@ -61,6 +61,7 @@ def log_table(name):
 chunks = log_table("material_chunks")
 turns = log_table("turns")
 retries = log_table("retry_attempts")
+drills = log_table("independent_drills")
 reports = Table(
     "reports",
     metadata,
