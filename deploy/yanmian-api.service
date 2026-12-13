@@ -1,0 +1,22 @@
+[Unit]
+Description=YanMian interview and accounts
+After=network-online.target
+
+[Service]
+User=yanmian
+Group=yanmian
+WorkingDirectory=/opt/yanmian/current/backend
+EnvironmentFile=/etc/yanmian/host.env
+Environment=PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=2
+ExecStart=/opt/yanmian/venv/bin/python -m uvicorn hosted:app --host 127.0.0.1 --port 18610 --workers 1 --no-access-log
+Restart=on-failure
+RestartSec=4
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/yanmian
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

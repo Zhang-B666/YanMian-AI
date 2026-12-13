@@ -1,0 +1,8688 @@
+[
+ {
+  "name": "北京大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [],
+  "featured": [
+   "世界史",
+   "中国语言文学",
+   "力学",
+   "化学",
+   "口腔医学",
+   "哲学",
+   "地理学",
+   "基础医学",
+   "外国语言文学",
+   "大气科学",
+   "应用经济学",
+   "心理学",
+   "政治学",
+   "数学",
+   "物理学",
+   "生物学",
+   "社会学",
+   "统计学",
+   "考古学",
+   "艺术学理论",
+   "计算机科学与技术",
+   "中国史",
+   "公共管理",
+   "工商管理",
+   "法学",
+   "环境科学与工程",
+   "理论经济学",
+   "生态学",
+   "电子科学与技术",
+   "药学",
+   "软件工程",
+   "马克思主义理论",
+   "临床医学",
+   "公共卫生与预防医学",
+   "教育学"
+  ],
+  "search": [
+   "beijingdaxue",
+   "bjdx"
+  ]
+ },
+ {
+  "name": "中国人民大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "理论经济学",
+   "应用经济学",
+   "法学",
+   "政治学",
+   "社会学",
+   "马克思主义理论",
+   "新闻传播学",
+   "中国史",
+   "统计学",
+   "工商管理",
+   "农林经济管理",
+   "公共管理",
+   "图书情报与档案管理"
+  ],
+  "featured": [
+   "公共管理",
+   "工商管理",
+   "应用经济学",
+   "新闻传播学",
+   "法学",
+   "理论经济学",
+   "社会学",
+   "统计学",
+   "马克思主义理论",
+   "哲学",
+   "政治学",
+   "中国史",
+   "中国语言文学",
+   "图书情报与档案管理"
+  ],
+  "search": [
+   "zhongguorenmindaxue",
+   "zgrmdx"
+  ]
+ },
+ {
+  "name": "清华大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [],
+  "featured": [
+   "仪器科学与技术",
+   "公共管理",
+   "力学",
+   "动力工程及工程热物理",
+   "化学",
+   "城乡规划学",
+   "工商管理",
+   "建筑学",
+   "控制科学与工程",
+   "机械工程",
+   "材料科学与工程",
+   "核科学与技术",
+   "水利工程",
+   "环境科学与工程",
+   "生物学",
+   "电气工程",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "设计学",
+   "风景园林学",
+   "马克思主义理论",
+   "信息与通信工程",
+   "化学工程与技术",
+   "土木工程",
+   "数学",
+   "法学",
+   "物理学",
+   "电子科学与技术",
+   "软件工程",
+   "外国语言文学",
+   "应用经济学",
+   "政治学",
+   "新闻传播学",
+   "生物医学工程",
+   "社会学",
+   "美术学",
+   "艺术学理论"
+  ],
+  "search": [
+   "qinghuadaxue",
+   "qhdx"
+  ]
+ },
+ {
+  "name": "北京交通大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "系统科学"
+  ],
+  "featured": [
+   "系统科学",
+   "交通运输工程",
+   "信息与通信工程",
+   "工商管理",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "beijingjiaotongdaxue",
+   "bjjtdx"
+  ]
+ },
+ {
+  "name": "北京工业大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "土木工程"
+  ],
+  "featured": [
+   "土木工程",
+   "环境科学与工程"
+  ],
+  "search": [
+   "beijinggongyedaxue",
+   "bjgydx"
+  ]
+ },
+ {
+  "name": "北京航空航天大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "工业和信息化部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "力学",
+   "仪器科学与技术",
+   "材料科学与工程",
+   "控制科学与工程",
+   "计算机科学与技术",
+   "交通运输工程",
+   "航空宇航科学与技术",
+   "软件工程"
+  ],
+  "featured": [
+   "仪器科学与技术",
+   "材料科学与工程",
+   "航空宇航科学与技术",
+   "软件工程",
+   "控制科学与工程",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "交通运输工程",
+   "信息与通信工程",
+   "公共管理",
+   "力学",
+   "外国语言文学",
+   "机械工程",
+   "生物医学工程"
+  ],
+  "search": [
+   "beijinghangkonghangtiandaxue",
+   "bjhkhtdx"
+  ]
+ },
+ {
+  "name": "北京理工大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "工业和信息化部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "物理学",
+   "材料科学与工程",
+   "控制科学与工程",
+   "兵器科学与技术"
+  ],
+  "featured": [
+   "兵器科学与技术",
+   "控制科学与工程",
+   "机械工程",
+   "信息与通信工程",
+   "光学工程",
+   "化学工程与技术",
+   "材料科学与工程",
+   "管理科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "beijingligongdaxue",
+   "bjlgdx"
+  ]
+ },
+ {
+  "name": "北京科技大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "科学技术史",
+   "材料科学与工程",
+   "冶金工程",
+   "矿业工程"
+  ],
+  "featured": [
+   "冶金工程",
+   "科学技术史",
+   "材料科学与工程"
+  ],
+  "search": [
+   "beijingkejidaxue",
+   "bjkjdx"
+  ]
+ },
+ {
+  "name": "北京化工大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学工程与技术"
+  ],
+  "featured": [
+   "化学工程与技术",
+   "材料科学与工程"
+  ],
+  "search": [
+   "beijinghuagongdaxue",
+   "bjhgdx"
+  ]
+ },
+ {
+  "name": "北京邮电大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "信息与通信工程",
+   "计算机科学与技术"
+  ],
+  "featured": [
+   "信息与通信工程",
+   "计算机科学与技术",
+   "电子科学与技术"
+  ],
+  "search": [
+   "beijingyoudiandaxue",
+   "bjyddx"
+  ]
+ },
+ {
+  "name": "中国农业大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学",
+   "农业工程",
+   "食品科学与工程",
+   "作物学",
+   "农业资源与环境",
+   "植物保护",
+   "畜牧学",
+   "兽医学",
+   "草学"
+  ],
+  "featured": [
+   "作物学",
+   "兽医学",
+   "农业工程",
+   "畜牧学",
+   "草学",
+   "食品科学与工程",
+   "生物学",
+   "农业资源与环境",
+   "植物保护"
+  ],
+  "search": [
+   "zhongguonongyedaxue",
+   "zgnydx"
+  ]
+ },
+ {
+  "name": "北京林业大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "风景园林学",
+   "林学"
+  ],
+  "featured": [
+   "林学",
+   "风景园林学"
+  ],
+  "search": [
+   "beijinglinyedaxue",
+   "bjlydx"
+  ]
+ },
+ {
+  "name": "北京协和医学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "国家卫生健康委员会",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学",
+   "生物医学工程",
+   "临床医学",
+   "公共卫生与预防医学",
+   "药学"
+  ],
+  "featured": [
+   "基础医学",
+   "药学",
+   "临床医学",
+   "护理学"
+  ],
+  "search": [
+   "beijingxieheyixueyuan",
+   "bjxhyxy"
+  ]
+ },
+ {
+  "name": "北京中医药大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "中医学",
+   "中西医结合",
+   "中药学"
+  ],
+  "featured": [
+   "中医学",
+   "中西医结合"
+  ],
+  "search": [
+   "beijingzhongyiyaodaxue",
+   "bjzyydx"
+  ]
+ },
+ {
+  "name": "北京师范大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "教育学",
+   "心理学",
+   "中国语言文学",
+   "外国语言文学",
+   "中国史",
+   "数学",
+   "地理学",
+   "系统科学",
+   "生态学",
+   "环境科学与工程",
+   "戏剧与影视学"
+  ],
+  "featured": [
+   "中国史",
+   "中国语言文学",
+   "地理学",
+   "心理学",
+   "戏剧与影视学",
+   "教育学",
+   "数学",
+   "环境科学与工程",
+   "公共管理",
+   "哲学",
+   "外国语言文学",
+   "理论经济学",
+   "生态学",
+   "统计学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "beijingshifandaxue",
+   "bjsfdx"
+  ]
+ },
+ {
+  "name": "首都师范大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "数学"
+  ],
+  "featured": [
+   "世界史",
+   "中国语言文学",
+   "教育学",
+   "美术学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "shoudushifandaxue",
+   "sdsfdx"
+  ]
+ },
+ {
+  "name": "北京外国语大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "外国语言文学"
+  ],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "beijingwaiguoyudaxue",
+   "bjwgydx"
+  ]
+ },
+ {
+  "name": "中国传媒大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "新闻传播学",
+   "戏剧与影视学"
+  ],
+  "featured": [
+   "戏剧与影视学",
+   "新闻传播学",
+   "艺术学理论"
+  ],
+  "search": [
+   "zhongguochuanmeidaxue",
+   "zgcmdx"
+  ]
+ },
+ {
+  "name": "中央财经大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学"
+  ],
+  "featured": [
+   "应用经济学",
+   "工商管理"
+  ],
+  "search": [
+   "zhongyangcaijingdaxue",
+   "zycjdx"
+  ]
+ },
+ {
+  "name": "对外经济贸易大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学"
+  ],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "外国语言文学",
+   "法学"
+  ],
+  "search": [
+   "duiwaijingjimaoyidaxue",
+   "dwjjmydx"
+  ]
+ },
+ {
+  "name": "外交学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "外交部",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "政治学"
+  ],
+  "featured": [],
+  "search": [
+   "waijiaoxueyuan",
+   "wjxy"
+  ]
+ },
+ {
+  "name": "中国人民公安大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "公安部",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "公安学"
+  ],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "zhongguorenmingongandaxue",
+   "zgrmgadx"
+  ]
+ },
+ {
+  "name": "北京体育大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "国家体育总局",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "体育学"
+  ],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "beijingtiyudaxue",
+   "bjtydx"
+  ]
+ },
+ {
+  "name": "中央音乐学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "音乐与舞蹈学"
+  ],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "zhongyangyinyuexueyuan",
+   "zyyyxy"
+  ]
+ },
+ {
+  "name": "中国音乐学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "音乐与舞蹈学"
+  ],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "zhongguoyinyuexueyuan",
+   "zgyyxy"
+  ]
+ },
+ {
+  "name": "中央美术学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "美术学",
+   "设计学"
+  ],
+  "featured": [
+   "美术学",
+   "设计学"
+  ],
+  "search": [
+   "zhongyangmeishuxueyuan",
+   "zymsxy"
+  ]
+ },
+ {
+  "name": "中央戏剧学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "戏剧与影视学"
+  ],
+  "featured": [
+   "戏剧与影视学"
+  ],
+  "search": [
+   "zhongyangxijuxueyuan",
+   "zyxjxy"
+  ]
+ },
+ {
+  "name": "中央民族大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "国家民委",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "民族学"
+  ],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "zhongyangminzudaxue",
+   "zymzdx"
+  ]
+ },
+ {
+  "name": "中国政法大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "法学"
+  ],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "zhongguozhengfadaxue",
+   "zgzfdx"
+  ]
+ },
+ {
+  "name": "南开大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学",
+   "世界史",
+   "数学",
+   "化学",
+   "统计学",
+   "材料科学与工程"
+  ],
+  "featured": [
+   "化学",
+   "工商管理",
+   "数学",
+   "理论经济学",
+   "统计学",
+   "世界史",
+   "中国史",
+   "中国语言文学",
+   "应用经济学",
+   "政治学",
+   "物理学",
+   "环境科学与工程",
+   "生物学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "nankaidaxue",
+   "nkdx"
+  ]
+ },
+ {
+  "name": "天津大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "材料科学与工程",
+   "动力工程及工程热物理",
+   "化学工程与技术",
+   "管理科学与工程"
+  ],
+  "featured": [
+   "化学工程与技术",
+   "仪器科学与技术",
+   "光学工程",
+   "机械工程",
+   "管理科学与工程",
+   "力学",
+   "动力工程及工程热物理",
+   "土木工程",
+   "城乡规划学",
+   "建筑学",
+   "材料科学与工程",
+   "水利工程",
+   "环境科学与工程",
+   "软件工程"
+  ],
+  "search": [
+   "tianjindaxue",
+   "tjdx"
+  ]
+ },
+ {
+  "name": "天津工业大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "纺织科学与工程"
+  ],
+  "featured": [
+   "纺织科学与工程"
+  ],
+  "search": [
+   "tianjingongyedaxue",
+   "tjgydx"
+  ]
+ },
+ {
+  "name": "天津医科大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "临床医学"
+  ],
+  "featured": [
+   "基础医学"
+  ],
+  "search": [
+   "tianjinyikedaxue",
+   "tjykdx"
+  ]
+ },
+ {
+  "name": "天津中医药大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "中药学"
+  ],
+  "featured": [
+   "中药学"
+  ],
+  "search": [
+   "tianjinzhongyiyaodaxue",
+   "tjzyydx"
+  ]
+ },
+ {
+  "name": "华北电力大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "电气工程"
+  ],
+  "featured": [
+   "电气工程",
+   "动力工程及工程热物理"
+  ],
+  "search": [
+   "huabeidianlidaxue",
+   "hbdldx"
+  ]
+ },
+ {
+  "name": "河北工业大学",
+  "city": "天津市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "电气工程"
+  ],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "hebeigongyedaxue",
+   "hbgydx"
+  ]
+ },
+ {
+  "name": "山西大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "物理学"
+  ],
+  "featured": [
+   "物理学"
+  ],
+  "search": [
+   "shanxidaxue",
+   "sxdx"
+  ]
+ },
+ {
+  "name": "太原理工大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学工程与技术"
+  ],
+  "featured": [
+   "化学工程与技术",
+   "机械工程"
+  ],
+  "search": [
+   "taiyuanligongdaxue",
+   "tylgdx"
+  ]
+ },
+ {
+  "name": "内蒙古大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学"
+  ],
+  "featured": [
+   "中国语言文学",
+   "民族学",
+   "生态学",
+   "生物学"
+  ],
+  "search": [
+   "neimenggudaxue",
+   "nmgdx"
+  ]
+ },
+ {
+  "name": "辽宁大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学"
+  ],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "法学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "liaoningdaxue",
+   "lndx"
+  ]
+ },
+ {
+  "name": "大连理工大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "力学",
+   "机械工程",
+   "化学工程与技术"
+  ],
+  "featured": [
+   "化学工程与技术",
+   "机械工程",
+   "力学",
+   "土木工程",
+   "工商管理",
+   "环境科学与工程",
+   "管理科学与工程"
+  ],
+  "search": [
+   "dalianligongdaxue",
+   "dllgdx"
+  ]
+ },
+ {
+  "name": "东北大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "冶金工程",
+   "控制科学与工程"
+  ],
+  "featured": [
+   "控制科学与工程",
+   "材料科学与工程",
+   "计算机科学与技术",
+   "软件工程"
+  ],
+  "search": [
+   "dongbeidaxue",
+   "dbdx"
+  ]
+ },
+ {
+  "name": "大连海事大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "交通运输部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "交通运输工程"
+  ],
+  "featured": [
+   "交通运输工程"
+  ],
+  "search": [
+   "dalianhaishidaxue",
+   "dlhsdx"
+  ]
+ },
+ {
+  "name": "吉林大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "考古学",
+   "数学",
+   "物理学",
+   "化学",
+   "生物学",
+   "材料科学与工程"
+  ],
+  "featured": [
+   "化学",
+   "马克思主义理论",
+   "哲学",
+   "工商管理",
+   "政治学",
+   "数学",
+   "机械工程",
+   "法学",
+   "物理学",
+   "考古学",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "jilindaxue",
+   "jldx"
+  ]
+ },
+ {
+  "name": "延边大学",
+  "city": "延边朝鲜族自治州",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "外国语言文学"
+  ],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "yanbiandaxue",
+   "ybdx"
+  ]
+ },
+ {
+  "name": "东北师范大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "马克思主义理论",
+   "教育学",
+   "世界史",
+   "化学",
+   "统计学",
+   "材料科学与工程"
+  ],
+  "featured": [
+   "马克思主义理论",
+   "教育学",
+   "生态学",
+   "统计学",
+   "世界史",
+   "生物学"
+  ],
+  "search": [
+   "dongbeishifandaxue",
+   "dbsfdx"
+  ]
+ },
+ {
+  "name": "哈尔滨工业大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "工业和信息化部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "力学",
+   "机械工程",
+   "材料科学与工程",
+   "控制科学与工程",
+   "计算机科学与技术",
+   "土木工程",
+   "航空宇航科学与技术",
+   "环境科学与工程"
+  ],
+  "featured": [
+   "控制科学与工程",
+   "机械工程",
+   "环境科学与工程",
+   "力学",
+   "土木工程",
+   "材料科学与工程",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "仪器科学与技术",
+   "信息与通信工程",
+   "光学工程",
+   "动力工程及工程热物理",
+   "化学工程与技术",
+   "城乡规划学",
+   "数学",
+   "电气工程",
+   "软件工程"
+  ],
+  "search": [
+   "haerbingongyedaxue",
+   "hebgydx"
+  ]
+ },
+ {
+  "name": "哈尔滨工程大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "工业和信息化部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "船舶与海洋工程"
+  ],
+  "featured": [
+   "船舶与海洋工程",
+   "控制科学与工程"
+  ],
+  "search": [
+   "haerbingongchengdaxue",
+   "hebgcdx"
+  ]
+ },
+ {
+  "name": "东北农业大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "畜牧学"
+  ],
+  "featured": [
+   "兽医学",
+   "农业工程",
+   "食品科学与工程"
+  ],
+  "search": [
+   "dongbeinongyedaxue",
+   "dbnydx"
+  ]
+ },
+ {
+  "name": "东北林业大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "林业工程",
+   "林学"
+  ],
+  "featured": [
+   "林业工程"
+  ],
+  "search": [
+   "dongbeilinyedaxue",
+   "dblydx"
+  ]
+ },
+ {
+  "name": "复旦大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "应用经济学",
+   "政治学",
+   "马克思主义理论",
+   "中国语言文学",
+   "外国语言文学",
+   "中国史",
+   "数学",
+   "物理学",
+   "化学",
+   "生物学",
+   "生态学",
+   "材料科学与工程",
+   "环境科学与工程",
+   "基础医学",
+   "临床医学",
+   "公共卫生与预防医学",
+   "中西医结合",
+   "药学",
+   "集成电路科学与工程"
+  ],
+  "featured": [
+   "中国史",
+   "哲学",
+   "政治学",
+   "数学",
+   "理论经济学",
+   "中国语言文学",
+   "临床医学",
+   "化学",
+   "基础医学",
+   "工商管理",
+   "新闻传播学",
+   "物理学",
+   "马克思主义理论",
+   "中西医结合",
+   "公共卫生与预防医学",
+   "公共管理",
+   "外国语言文学",
+   "应用经济学",
+   "生态学",
+   "生物学",
+   "电子科学与技术",
+   "社会学",
+   "药学"
+  ],
+  "search": [
+   "fudandaxue",
+   "fddx"
+  ]
+ },
+ {
+  "name": "同济大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学",
+   "建筑学",
+   "土木工程",
+   "测绘科学与技术",
+   "环境科学与工程",
+   "城乡规划学",
+   "风景园林学",
+   "设计学"
+  ],
+  "featured": [
+   "土木工程",
+   "城乡规划学",
+   "环境科学与工程",
+   "管理科学与工程",
+   "设计学",
+   "交通运输工程",
+   "建筑学",
+   "数学",
+   "机械工程",
+   "计算机科学与技术",
+   "软件工程",
+   "风景园林学"
+  ],
+  "search": [
+   "tongjidaxue",
+   "tjdx"
+  ]
+ },
+ {
+  "name": "上海交通大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "数学",
+   "物理学",
+   "化学",
+   "生物学",
+   "机械工程",
+   "材料科学与工程",
+   "电子科学与技术",
+   "信息与通信工程",
+   "控制科学与工程",
+   "计算机科学与技术",
+   "土木工程",
+   "化学工程与技术",
+   "船舶与海洋工程",
+   "基础医学",
+   "临床医学",
+   "口腔医学",
+   "药学",
+   "工商管理"
+  ],
+  "featured": [
+   "临床医学",
+   "工商管理",
+   "机械工程",
+   "生物学",
+   "船舶与海洋工程",
+   "信息与通信工程",
+   "动力工程及工程热物理",
+   "外国语言文学",
+   "控制科学与工程",
+   "数学",
+   "材料科学与工程",
+   "物理学",
+   "生物医学工程",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "仪器科学与技术",
+   "公共管理",
+   "化学",
+   "基础医学",
+   "新闻传播学",
+   "法学",
+   "环境科学与工程",
+   "电子科学与技术",
+   "药学",
+   "软件工程"
+  ],
+  "search": [
+   "shanghaijiaotongdaxue",
+   "shjtdx"
+  ]
+ },
+ {
+  "name": "华东理工大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "材料科学与工程",
+   "化学工程与技术"
+  ],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "huadongligongdaxue",
+   "hdlgdx"
+  ]
+ },
+ {
+  "name": "东华大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程",
+   "纺织科学与工程"
+  ],
+  "featured": [
+   "纺织科学与工程"
+  ],
+  "search": [
+   "donghuadaxue",
+   "dhdx"
+  ]
+ },
+ {
+  "name": "上海海洋大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "水产"
+  ],
+  "featured": [
+   "水产"
+  ],
+  "search": [
+   "shanghaihaiyangdaxue",
+   "shhydx"
+  ]
+ },
+ {
+  "name": "上海中医药大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "中医学",
+   "中药学"
+  ],
+  "featured": [
+   "中医学",
+   "中药学",
+   "中西医结合"
+  ],
+  "search": [
+   "shanghaizhongyiyaodaxue",
+   "shzyydx"
+  ]
+ },
+ {
+  "name": "华东师范大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "教育学",
+   "生态学",
+   "统计学"
+  ],
+  "featured": [
+   "世界史",
+   "教育学",
+   "中国语言文学",
+   "体育学",
+   "地理学",
+   "统计学",
+   "软件工程",
+   "外国语言文学",
+   "心理学",
+   "数学",
+   "生态学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "huadongshifandaxue",
+   "hdsfdx"
+  ]
+ },
+ {
+  "name": "上海外国语大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "外国语言文学"
+  ],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "shanghaiwaiguoyudaxue",
+   "shwgydx"
+  ]
+ },
+ {
+  "name": "上海财经大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学"
+  ],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "shanghaicaijingdaxue",
+   "shcjdx"
+  ]
+ },
+ {
+  "name": "上海体育大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "体育学"
+  ],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "shanghaitiyudaxue",
+   "shtydx"
+  ]
+ },
+ {
+  "name": "上海音乐学院",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "音乐与舞蹈学"
+  ],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "shanghaiyinyuexueyuan",
+   "shyyxy"
+  ]
+ },
+ {
+  "name": "上海大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "机械工程"
+  ],
+  "featured": [
+   "社会学",
+   "美术学"
+  ],
+  "search": [
+   "shanghaidaxue",
+   "shdx"
+  ]
+ },
+ {
+  "name": "南京大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "理论经济学",
+   "中国语言文学",
+   "外国语言文学",
+   "物理学",
+   "化学",
+   "天文学",
+   "大气科学",
+   "地质学",
+   "生物学",
+   "材料科学与工程",
+   "计算机科学与技术",
+   "化学工程与技术",
+   "矿业工程",
+   "环境科学与工程",
+   "图书情报与档案管理"
+  ],
+  "featured": [
+   "图书情报与档案管理",
+   "地质学",
+   "天文学",
+   "中国史",
+   "中国语言文学",
+   "哲学",
+   "外国语言文学",
+   "工商管理",
+   "物理学",
+   "环境科学与工程",
+   "生物学",
+   "社会学",
+   "计算机科学与技术",
+   "软件工程",
+   "化学",
+   "地理学",
+   "数学",
+   "法学",
+   "理论经济学",
+   "生态学",
+   "电子科学与技术"
+  ],
+  "search": [
+   "nanjingdaxue",
+   "njdx"
+  ]
+ },
+ {
+  "name": "苏州大学",
+  "city": "苏州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程"
+  ],
+  "featured": [
+   "设计学",
+   "软件工程"
+  ],
+  "search": [
+   "suzhoudaxue",
+   "szdx"
+  ]
+ },
+ {
+  "name": "东南大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "机械工程",
+   "材料科学与工程",
+   "电子科学与技术",
+   "信息与通信工程",
+   "控制科学与工程",
+   "计算机科学与技术",
+   "建筑学",
+   "土木工程",
+   "交通运输工程",
+   "生物医学工程",
+   "风景园林学",
+   "艺术学理论"
+  ],
+  "featured": [
+   "交通运输工程",
+   "土木工程",
+   "建筑学",
+   "生物医学工程",
+   "艺术学理论",
+   "电子科学与技术",
+   "仪器科学与技术",
+   "信息与通信工程",
+   "城乡规划学",
+   "控制科学与工程",
+   "管理科学与工程",
+   "风景园林学"
+  ],
+  "search": [
+   "dongnandaxue",
+   "dndx"
+  ]
+ },
+ {
+  "name": "南京航空航天大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "工业和信息化部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "力学",
+   "控制科学与工程",
+   "航空宇航科学与技术"
+  ],
+  "featured": [
+   "力学",
+   "机械工程",
+   "管理科学与工程"
+  ],
+  "search": [
+   "nanjinghangkonghangtiandaxue",
+   "njhkhtdx"
+  ]
+ },
+ {
+  "name": "南京理工大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "工业和信息化部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "兵器科学与技术"
+  ],
+  "featured": [
+   "兵器科学与技术",
+   "化学工程与技术"
+  ],
+  "search": [
+   "nanjingligongdaxue",
+   "njlgdx"
+  ]
+ },
+ {
+  "name": "中国矿业大学",
+  "city": "徐州市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "矿业工程",
+   "安全科学与工程"
+  ],
+  "featured": [
+   "安全科学与工程",
+   "矿业工程",
+   "地质资源与地质工程",
+   "测绘科学与技术"
+  ],
+  "search": [
+   "zhongguokuangyedaxue",
+   "zgkydx"
+  ]
+ },
+ {
+  "name": "南京邮电大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "电子科学与技术"
+  ],
+  "featured": [
+   "信息与通信工程",
+   "光学工程",
+   "电子科学与技术"
+  ],
+  "search": [
+   "nanjingyoudiandaxue",
+   "njyddx"
+  ]
+ },
+ {
+  "name": "河海大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "水利工程",
+   "环境科学与工程"
+  ],
+  "featured": [
+   "水利工程",
+   "土木工程",
+   "环境科学与工程"
+  ],
+  "search": [
+   "hehaidaxue",
+   "hhdx"
+  ]
+ },
+ {
+  "name": "江南大学",
+  "city": "无锡市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "轻工技术与工程",
+   "食品科学与工程"
+  ],
+  "featured": [
+   "轻工技术与工程",
+   "食品科学与工程",
+   "设计学"
+  ],
+  "search": [
+   "jiangnandaxue",
+   "jndx"
+  ]
+ },
+ {
+  "name": "南京林业大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "林业工程"
+  ],
+  "featured": [
+   "林业工程",
+   "林学",
+   "风景园林学"
+  ],
+  "search": [
+   "nanjinglinyedaxue",
+   "njlydx"
+  ]
+ },
+ {
+  "name": "南京信息工程大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "大气科学"
+  ],
+  "featured": [
+   "大气科学"
+  ],
+  "search": [
+   "nanjingxinxigongchengdaxue",
+   "njxxgcdx"
+  ]
+ },
+ {
+  "name": "南京农业大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "作物学",
+   "农业资源与环境"
+  ],
+  "featured": [
+   "作物学",
+   "农业资源与环境",
+   "农林经济管理",
+   "植物保护",
+   "公共管理",
+   "园艺学",
+   "食品科学与工程"
+  ],
+  "search": [
+   "nanjingnongyedaxue",
+   "njnydx"
+  ]
+ },
+ {
+  "name": "南京医科大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "公共卫生与预防医学"
+  ],
+  "featured": [
+   "公共卫生与预防医学"
+  ],
+  "search": [
+   "nanjingyikedaxue",
+   "njykdx"
+  ]
+ },
+ {
+  "name": "南京中医药大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "中药学"
+  ],
+  "featured": [
+   "中医学",
+   "中药学",
+   "中西医结合"
+  ],
+  "search": [
+   "nanjingzhongyiyaodaxue",
+   "njzyydx"
+  ]
+ },
+ {
+  "name": "中国药科大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "中药学"
+  ],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "zhongguoyaokedaxue",
+   "zgykdx"
+  ]
+ },
+ {
+  "name": "南京师范大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "地理学"
+  ],
+  "featured": [
+   "教育学",
+   "马克思主义理论",
+   "中国语言文学",
+   "地理学",
+   "外国语言文学",
+   "美术学"
+  ],
+  "search": [
+   "nanjingshifandaxue",
+   "njsfdx"
+  ]
+ },
+ {
+  "name": "浙江大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "生物学",
+   "生态学",
+   "机械工程",
+   "光学工程",
+   "材料科学与工程",
+   "动力工程及工程热物理",
+   "电气工程",
+   "控制科学与工程",
+   "计算机科学与技术",
+   "土木工程",
+   "农业工程",
+   "环境科学与工程",
+   "软件工程",
+   "园艺学",
+   "植物保护",
+   "基础医学",
+   "临床医学",
+   "药学",
+   "管理科学与工程",
+   "农林经济管理"
+  ],
+  "featured": [
+   "临床医学",
+   "光学工程",
+   "农业工程",
+   "农业资源与环境",
+   "农林经济管理",
+   "园艺学",
+   "控制科学与工程",
+   "植物保护",
+   "生态学",
+   "计算机科学与技术",
+   "软件工程",
+   "中国语言文学",
+   "公共管理",
+   "动力工程及工程热物理",
+   "化学工程与技术",
+   "土木工程",
+   "外国语言文学",
+   "机械工程",
+   "材料科学与工程",
+   "环境科学与工程",
+   "管理科学与工程",
+   "药学",
+   "作物学",
+   "化学",
+   "基础医学",
+   "工商管理",
+   "教育学",
+   "数学",
+   "法学",
+   "物理学",
+   "理论经济学",
+   "生物医学工程",
+   "生物学",
+   "电子科学与技术",
+   "电气工程",
+   "畜牧学",
+   "设计学",
+   "食品科学与工程",
+   "马克思主义理论"
+  ],
+  "search": [
+   "zhejiangdaxue",
+   "zjdx"
+  ]
+ },
+ {
+  "name": "中国美术学院",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "美术学"
+  ],
+  "featured": [
+   "美术学",
+   "设计学",
+   "艺术学理论"
+  ],
+  "search": [
+   "zhongguomeishuxueyuan",
+   "zgmsxy"
+  ]
+ },
+ {
+  "name": "安徽大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程"
+  ],
+  "featured": [
+   "应用经济学",
+   "数学",
+   "新闻传播学",
+   "法学",
+   "生态学",
+   "统计学",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "anhuidaxue",
+   "ahdx"
+  ]
+ },
+ {
+  "name": "中国科学技术大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "中国科学院",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "数学",
+   "物理学",
+   "化学",
+   "天文学",
+   "地球物理学",
+   "生物学",
+   "科学技术史",
+   "材料科学与工程",
+   "计算机科学与技术",
+   "核科学与技术",
+   "安全科学与工程"
+  ],
+  "featured": [
+   "化学",
+   "地球物理学",
+   "天文学",
+   "安全科学与工程",
+   "核科学与技术",
+   "物理学",
+   "科学技术史",
+   "数学",
+   "生物学",
+   "材料科学与工程",
+   "环境科学与工程",
+   "管理科学与工程",
+   "统计学",
+   "计算机科学与技术",
+   "软件工程"
+  ],
+  "search": [
+   "zhongguokexuejishudaxue",
+   "zgkxjsdx"
+  ]
+ },
+ {
+  "name": "合肥工业大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "管理科学与工程"
+  ],
+  "featured": [
+   "管理科学与工程"
+  ],
+  "search": [
+   "hefeigongyedaxue",
+   "hfgydx"
+  ]
+ },
+ {
+  "name": "厦门大学",
+  "city": "厦门市",
+  "province": "福建省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "教育学",
+   "化学",
+   "海洋科学",
+   "生物学",
+   "生态学",
+   "统计学"
+  ],
+  "featured": [
+   "海洋科学",
+   "化学",
+   "工商管理",
+   "应用经济学",
+   "统计学",
+   "法学",
+   "生物学"
+  ],
+  "search": [
+   "xiamendaxue",
+   "xmdx"
+  ]
+ },
+ {
+  "name": "福州大学",
+  "city": "福州市",
+  "province": "福建省",
+  "authority": "福建省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学"
+  ],
+  "featured": [
+   "化学"
+  ],
+  "search": [
+   "fuzhoudaxue",
+   "fzdx"
+  ]
+ },
+ {
+  "name": "南昌大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程"
+  ],
+  "featured": [
+   "食品科学与工程"
+  ],
+  "search": [
+   "nanchangdaxue",
+   "ncdx"
+  ]
+ },
+ {
+  "name": "山东大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "中国语言文学",
+   "数学",
+   "化学",
+   "临床医学"
+  ],
+  "featured": [
+   "数学",
+   "中国语言文学",
+   "马克思主义理论",
+   "外国语言文学",
+   "工商管理",
+   "应用经济学",
+   "控制科学与工程",
+   "药学"
+  ],
+  "search": [
+   "shandongdaxue",
+   "sddx"
+  ]
+ },
+ {
+  "name": "中国海洋大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "海洋科学",
+   "水产"
+  ],
+  "featured": [
+   "水产",
+   "海洋科学"
+  ],
+  "search": [
+   "zhongguohaiyangdaxue",
+   "zghydx"
+  ]
+ },
+ {
+  "name": "中国石油大学（华东）",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "地质资源与地质工程",
+   "石油与天然气工程"
+  ],
+  "featured": [],
+  "search": [
+   "zhongguoshiyoudaxue（huadong）",
+   "zgsydx（hd）"
+  ]
+ },
+ {
+  "name": "郑州大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "材料科学与工程",
+   "临床医学"
+  ],
+  "featured": [
+   "公共管理",
+   "化学",
+   "化学工程与技术",
+   "材料科学与工程",
+   "水利工程",
+   "考古学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "zhengzhoudaxue",
+   "zzdx"
+  ]
+ },
+ {
+  "name": "河南大学",
+  "city": "开封市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学"
+  ],
+  "featured": [
+   "中国语言文学",
+   "地理学",
+   "教育学"
+  ],
+  "search": [
+   "henandaxue",
+   "hndx"
+  ]
+ },
+ {
+  "name": "武汉大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "理论经济学",
+   "法学",
+   "马克思主义理论",
+   "化学",
+   "地球物理学",
+   "生物学",
+   "土木工程",
+   "水利工程",
+   "测绘科学与技术",
+   "口腔医学",
+   "图书情报与档案管理"
+  ],
+  "featured": [
+   "图书情报与档案管理",
+   "地球物理学",
+   "测绘科学与技术",
+   "马克思主义理论",
+   "公共管理",
+   "法学",
+   "生物学",
+   "软件工程",
+   "中国语言文学",
+   "化学",
+   "哲学",
+   "地理学",
+   "工商管理",
+   "数学",
+   "新闻传播学",
+   "水利工程",
+   "物理学",
+   "理论经济学",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "wuhandaxue",
+   "whdx"
+  ]
+ },
+ {
+  "name": "华中科技大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "机械工程",
+   "光学工程",
+   "材料科学与工程",
+   "动力工程及工程热物理",
+   "电气工程",
+   "计算机科学与技术",
+   "基础医学",
+   "临床医学",
+   "公共卫生与预防医学"
+  ],
+  "featured": [
+   "光学工程",
+   "公共卫生与预防医学",
+   "机械工程",
+   "生物医学工程",
+   "新闻传播学",
+   "电气工程",
+   "计算机科学与技术",
+   "临床医学",
+   "公共管理",
+   "动力工程及工程热物理",
+   "工商管理",
+   "控制科学与工程",
+   "物理学",
+   "生物学"
+  ],
+  "search": [
+   "huazhongkejidaxue",
+   "hzkjdx"
+  ]
+ },
+ {
+  "name": "中国地质大学（武汉）",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "地质学",
+   "地质资源与地质工程"
+  ],
+  "featured": [
+   "地质学",
+   "地质资源与地质工程"
+  ],
+  "search": [
+   "zhongguodizhidaxue（wuhan）",
+   "zgdzdx（wh）"
+  ]
+ },
+ {
+  "name": "武汉理工大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程"
+  ],
+  "featured": [
+   "材料科学与工程"
+  ],
+  "search": [
+   "wuhanligongdaxue",
+   "whlgdx"
+  ]
+ },
+ {
+  "name": "华中农业大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生物学",
+   "园艺学",
+   "畜牧学",
+   "兽医学",
+   "农林经济管理"
+  ],
+  "featured": [
+   "兽医学",
+   "园艺学",
+   "畜牧学",
+   "生物学",
+   "作物学",
+   "农林经济管理",
+   "食品科学与工程"
+  ],
+  "search": [
+   "huazhongnongyedaxue",
+   "hznydx"
+  ]
+ },
+ {
+  "name": "华中师范大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "政治学",
+   "教育学",
+   "中国语言文学"
+  ],
+  "featured": [
+   "教育学",
+   "马克思主义理论",
+   "中国史",
+   "政治学"
+  ],
+  "search": [
+   "huazhongshifandaxue",
+   "hzsfdx"
+  ]
+ },
+ {
+  "name": "中南财经政法大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "法学"
+  ],
+  "featured": [
+   "应用经济学",
+   "法学"
+  ],
+  "search": [
+   "zhongnancaijingzhengfadaxue",
+   "zncjzfdx"
+  ]
+ },
+ {
+  "name": "湘潭大学",
+  "city": "湘潭市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "数学"
+  ],
+  "featured": [
+   "数学",
+   "法学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "xiangtandaxue",
+   "xtdx"
+  ]
+ },
+ {
+  "name": "湖南大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "机械工程",
+   "电气工程"
+  ],
+  "featured": [
+   "化学",
+   "土木工程",
+   "工商管理",
+   "机械工程",
+   "设计学"
+  ],
+  "search": [
+   "hunandaxue",
+   "hndx"
+  ]
+ },
+ {
+  "name": "中南大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "数学",
+   "材料科学与工程",
+   "冶金工程",
+   "矿业工程",
+   "交通运输工程"
+  ],
+  "featured": [
+   "冶金工程",
+   "护理学",
+   "矿业工程",
+   "临床医学",
+   "土木工程",
+   "安全科学与工程",
+   "控制科学与工程",
+   "机械工程",
+   "材料科学与工程",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "马克思主义理论"
+  ],
+  "search": [
+   "zhongnandaxue",
+   "zndx"
+  ]
+ },
+ {
+  "name": "湖南师范大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "外国语言文学"
+  ],
+  "featured": [
+   "外国语言文学",
+   "教育学",
+   "数学"
+  ],
+  "search": [
+   "hunanshifandaxue",
+   "hnsfdx"
+  ]
+ },
+ {
+  "name": "中山大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "哲学",
+   "数学",
+   "化学",
+   "生物学",
+   "生态学",
+   "材料科学与工程",
+   "电子科学与技术",
+   "基础医学",
+   "临床医学",
+   "药学",
+   "工商管理"
+  ],
+  "featured": [
+   "工商管理",
+   "生态学",
+   "公共管理",
+   "马克思主义理论",
+   "中国史",
+   "中国语言文学",
+   "临床医学",
+   "化学",
+   "哲学",
+   "基础医学",
+   "数学",
+   "物理学",
+   "生物学",
+   "药学"
+  ],
+  "search": [
+   "zhongshandaxue",
+   "zsdx"
+  ]
+ },
+ {
+  "name": "暨南大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "中央统战部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "药学"
+  ],
+  "featured": [
+   "新闻传播学"
+  ],
+  "search": [
+   "jinandaxue",
+   "jndx"
+  ]
+ },
+ {
+  "name": "华南理工大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "材料科学与工程",
+   "轻工技术与工程",
+   "食品科学与工程"
+  ],
+  "featured": [
+   "轻工技术与工程",
+   "化学工程与技术",
+   "建筑学",
+   "机械工程",
+   "材料科学与工程",
+   "环境科学与工程",
+   "管理科学与工程",
+   "食品科学与工程"
+  ],
+  "search": [
+   "huananligongdaxue",
+   "hnlgdx"
+  ]
+ },
+ {
+  "name": "华南农业大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "作物学"
+  ],
+  "featured": [
+   "兽医学"
+  ],
+  "search": [
+   "huanannongyedaxue",
+   "hnnydx"
+  ]
+ },
+ {
+  "name": "广州医科大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "临床医学"
+  ],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "guangzhouyikedaxue",
+   "gzykdx"
+  ]
+ },
+ {
+  "name": "广州中医药大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "中医学"
+  ],
+  "featured": [
+   "中西医结合"
+  ],
+  "search": [
+   "guangzhouzhongyiyaodaxue",
+   "gzzyydx"
+  ]
+ },
+ {
+  "name": "华南师范大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "物理学"
+  ],
+  "featured": [
+   "心理学",
+   "体育学",
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "huananshifandaxue",
+   "hnsfdx"
+  ]
+ },
+ {
+  "name": "海南大学",
+  "city": "海口市",
+  "province": "海南省",
+  "authority": "海南省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "作物学"
+  ],
+  "featured": [
+   "工商管理",
+   "法学"
+  ],
+  "search": [
+   "hainandaxue",
+   "hndx"
+  ]
+ },
+ {
+  "name": "广西大学",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "土木工程"
+  ],
+  "featured": [
+   "化学工程与技术",
+   "应用经济学"
+  ],
+  "search": [
+   "guangxidaxue",
+   "gxdx"
+  ]
+ },
+ {
+  "name": "四川大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "数学",
+   "化学",
+   "材料科学与工程",
+   "基础医学",
+   "口腔医学",
+   "护理学"
+  ],
+  "featured": [
+   "口腔医学",
+   "中国语言文学",
+   "临床医学",
+   "公共管理",
+   "化学",
+   "化学工程与技术",
+   "工商管理",
+   "护理学",
+   "数学",
+   "材料科学与工程",
+   "生物医学工程",
+   "生物学",
+   "管理科学与工程",
+   "药学",
+   "软件工程",
+   "马克思主义理论"
+  ],
+  "search": [
+   "sichuandaxue",
+   "scdx"
+  ]
+ },
+ {
+  "name": "重庆大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "机械工程",
+   "电气工程",
+   "土木工程"
+  ],
+  "featured": [
+   "仪器科学与技术",
+   "机械工程",
+   "电气工程"
+  ],
+  "search": [
+   "chongqingdaxue",
+   "cqdx"
+  ]
+ },
+ {
+  "name": "西南交通大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "交通运输工程"
+  ],
+  "featured": [
+   "交通运输工程",
+   "土木工程"
+  ],
+  "search": [
+   "xinanjiaotongdaxue",
+   "xnjtdx"
+  ]
+ },
+ {
+  "name": "电子科技大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "电子科学与技术",
+   "信息与通信工程"
+  ],
+  "featured": [
+   "信息与通信工程",
+   "电子科学与技术",
+   "计算机科学与技术",
+   "光学工程"
+  ],
+  "search": [
+   "dianzikejidaxue",
+   "dzkjdx"
+  ]
+ },
+ {
+  "name": "西南石油大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "石油与天然气工程"
+  ],
+  "featured": [
+   "石油与天然气工程"
+  ],
+  "search": [
+   "xinanshiyoudaxue",
+   "xnsydx"
+  ]
+ },
+ {
+  "name": "成都理工大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "地质资源与地质工程"
+  ],
+  "featured": [
+   "地质资源与地质工程"
+  ],
+  "search": [
+   "chengduligongdaxue",
+   "cdlgdx"
+  ]
+ },
+ {
+  "name": "四川农业大学",
+  "city": "雅安市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "作物学"
+  ],
+  "featured": [
+   "畜牧学"
+  ],
+  "search": [
+   "sichuannongyedaxue",
+   "scnydx"
+  ]
+ },
+ {
+  "name": "成都中医药大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "中药学"
+  ],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "chengduzhongyiyaodaxue",
+   "cdzyydx"
+  ]
+ },
+ {
+  "name": "西南大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "教育学",
+   "生物学"
+  ],
+  "featured": [
+   "心理学",
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "xinandaxue",
+   "xndx"
+  ]
+ },
+ {
+  "name": "西南财经大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "应用经济学"
+  ],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "xinancaijingdaxue",
+   "xncjdx"
+  ]
+ },
+ {
+  "name": "贵州大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "植物保护"
+  ],
+  "featured": [
+   "植物保护"
+  ],
+  "search": [
+   "guizhoudaxue",
+   "gzdx"
+  ]
+ },
+ {
+  "name": "云南大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "民族学",
+   "生态学"
+  ],
+  "featured": [
+   "民族学",
+   "生态学"
+  ],
+  "search": [
+   "yunnandaxue",
+   "yndx"
+  ]
+ },
+ {
+  "name": "西藏大学",
+  "city": "拉萨市",
+  "province": "西藏自治区",
+  "authority": "西藏自治区",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生态学"
+  ],
+  "featured": [],
+  "search": [
+   "xizangdaxue",
+   "xzdx"
+  ]
+ },
+ {
+  "name": "西北大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "考古学",
+   "地质学"
+  ],
+  "featured": [
+   "考古学",
+   "理论经济学"
+  ],
+  "search": [
+   "xibeidaxue",
+   "xbdx"
+  ]
+ },
+ {
+  "name": "西安交通大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "教育部",
+  "tags": [
+   "C9",
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "力学",
+   "机械工程",
+   "材料科学与工程",
+   "动力工程及工程热物理",
+   "电气工程",
+   "控制科学与工程",
+   "管理科学与工程",
+   "工商管理"
+  ],
+  "featured": [
+   "动力工程及工程热物理",
+   "电气工程",
+   "力学",
+   "工商管理",
+   "数学",
+   "机械工程",
+   "公共管理",
+   "应用经济学",
+   "控制科学与工程",
+   "材料科学与工程",
+   "电子科学与技术",
+   "管理科学与工程",
+   "计算机科学与技术",
+   "马克思主义理论"
+  ],
+  "search": [
+   "xianjiaotongdaxue",
+   "xajtdx"
+  ]
+ },
+ {
+  "name": "西北工业大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "工业和信息化部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "机械工程",
+   "材料科学与工程",
+   "航空宇航科学与技术"
+  ],
+  "featured": [
+   "航空宇航科学与技术",
+   "材料科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "xibeigongyedaxue",
+   "xbgydx"
+  ]
+ },
+ {
+  "name": "西安电子科技大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "信息与通信工程",
+   "计算机科学与技术"
+  ],
+  "featured": [
+   "电子科学与技术",
+   "信息与通信工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "xiandianzikejidaxue",
+   "xadzkjdx"
+  ]
+ },
+ {
+  "name": "长安大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "交通运输工程"
+  ],
+  "featured": [
+   "交通运输工程",
+   "地质资源与地质工程"
+  ],
+  "search": [
+   "changandaxue",
+   "cadx"
+  ]
+ },
+ {
+  "name": "西北农林科技大学",
+  "city": "咸阳市",
+  "province": "陕西省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "植物保护",
+   "畜牧学"
+  ],
+  "featured": [
+   "林学"
+  ],
+  "search": [
+   "xibeinonglinkejidaxue",
+   "xbnlkjdx"
+  ]
+ },
+ {
+  "name": "陕西师范大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "中国语言文学"
+  ],
+  "featured": [
+   "中国史",
+   "中国语言文学",
+   "化学",
+   "心理学",
+   "教育学",
+   "数学",
+   "生物学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "shanxishifandaxue",
+   "sxsfdx"
+  ]
+ },
+ {
+  "name": "兰州大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "教育部",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "大气科学",
+   "生态学",
+   "草学"
+  ],
+  "featured": [
+   "草学",
+   "生态学"
+  ],
+  "search": [
+   "lanzhoudaxue",
+   "lzdx"
+  ]
+ },
+ {
+  "name": "青海大学",
+  "city": "西宁市",
+  "province": "青海省",
+  "authority": "青海省",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "生态学"
+  ],
+  "featured": [
+   "草学"
+  ],
+  "search": [
+   "qinghaidaxue",
+   "qhdx"
+  ]
+ },
+ {
+  "name": "宁夏大学",
+  "city": "银川市",
+  "province": "宁夏回族自治区",
+  "authority": "宁夏回族自治区",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学工程与技术"
+  ],
+  "featured": [
+   "民族学",
+   "草学"
+  ],
+  "search": [
+   "ningxiadaxue",
+   "nxdx"
+  ]
+ },
+ {
+  "name": "新疆大学",
+  "city": "乌鲁木齐市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆维吾尔自治区",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "马克思主义理论",
+   "化学",
+   "计算机科学与技术"
+  ],
+  "featured": [
+   "数学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "xinjiangdaxue",
+   "xjdx"
+  ]
+ },
+ {
+  "name": "石河子大学",
+  "city": "石河子市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆生产建设兵团",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "化学工程与技术"
+  ],
+  "featured": [
+   "农业工程",
+   "化学工程与技术"
+  ],
+  "search": [
+   "shihezidaxue",
+   "shzdx"
+  ]
+ },
+ {
+  "name": "中国矿业大学（北京）",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "矿业工程",
+   "安全科学与工程"
+  ],
+  "featured": [],
+  "search": [
+   "zhongguokuangyedaxue（beijing）",
+   "zgkydx（bj）"
+  ]
+ },
+ {
+  "name": "中国石油大学（北京）",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "地质资源与地质工程",
+   "石油与天然气工程"
+  ],
+  "featured": [
+   "地质资源与地质工程",
+   "石油与天然气工程",
+   "化学工程与技术"
+  ],
+  "search": [
+   "zhongguoshiyoudaxue（beijing）",
+   "zgsydx（bj）"
+  ]
+ },
+ {
+  "name": "中国地质大学（北京）",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "地质学",
+   "地质资源与地质工程"
+  ],
+  "featured": [],
+  "search": [
+   "zhongguodizhidaxue（beijing）",
+   "zgdzdx（bj）"
+  ]
+ },
+ {
+  "name": "宁波大学",
+  "city": "宁波市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "力学"
+  ],
+  "featured": [
+   "外国语言文学",
+   "水产"
+  ],
+  "search": [
+   "ningbodaxue",
+   "nbdx"
+  ]
+ },
+ {
+  "name": "南方科技大学",
+  "city": "深圳市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "数学"
+  ],
+  "featured": [],
+  "search": [
+   "nanfangkejidaxue",
+   "nfkjdx"
+  ]
+ },
+ {
+  "name": "上海科技大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市 中国科学院",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "材料科学与工程"
+  ],
+  "featured": [],
+  "search": [
+   "shanghaikejidaxue",
+   "shkjdx"
+  ]
+ },
+ {
+  "name": "中国科学院大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "中国科学院",
+  "tags": [
+   "双一流"
+  ],
+  "disciplines": [
+   "化学",
+   "材料科学与工程"
+  ],
+  "featured": [],
+  "search": [
+   "zhongguokexueyuandaxue",
+   "zgkxydx"
+  ]
+ },
+ {
+  "name": "国防科技大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "中央军委",
+  "tags": [
+   "985",
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "信息与通信工程",
+   "计算机科学与技术",
+   "航空宇航科学与技术",
+   "软件工程",
+   "管理科学与工程"
+  ],
+  "featured": [
+   "管理科学与工程",
+   "系统科学",
+   "计算机科学与技术",
+   "软件工程",
+   "信息与通信工程",
+   "光学工程",
+   "控制科学与工程",
+   "机械工程"
+  ],
+  "search": [
+   "guofangkejidaxue",
+   "gfkjdx"
+  ]
+ },
+ {
+  "name": "海军军医大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "海军",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "基础医学"
+  ],
+  "featured": [
+   "护理学",
+   "基础医学",
+   "药学"
+  ],
+  "search": [
+   "haijunjunyidaxue",
+   "hjjydx"
+  ]
+ },
+ {
+  "name": "空军军医大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "空军",
+  "tags": [
+   "211",
+   "双一流"
+  ],
+  "disciplines": [
+   "临床医学"
+  ],
+  "featured": [
+   "口腔医学"
+  ],
+  "search": [
+   "kongjunjunyidaxue",
+   "kjjydx"
+  ]
+ },
+ {
+  "name": "三峡大学",
+  "city": "宜昌市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程",
+   "水利工程",
+   "电气工程"
+  ],
+  "search": [
+   "sanxiadaxue",
+   "sxdx"
+  ]
+ },
+ {
+  "name": "上海对外经贸大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学",
+   "应用经济学"
+  ],
+  "search": [
+   "shanghaiduiwaijingmaodaxue",
+   "shdwjmdx"
+  ]
+ },
+ {
+  "name": "上海工程技术大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "机械工程"
+  ],
+  "search": [
+   "shanghaigongchengjishudaxue",
+   "shgcjsdx"
+  ]
+ },
+ {
+  "name": "上海师范大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "教育学"
+  ],
+  "search": [
+   "shanghaishifandaxue",
+   "shsfdx"
+  ]
+ },
+ {
+  "name": "上海应用技术大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "shanghaiyingyongjishudaxue",
+   "shyyjsdx"
+  ]
+ },
+ {
+  "name": "上海戏剧学院",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学"
+  ],
+  "search": [
+   "shanghaixijuxueyuan",
+   "shxjxy"
+  ]
+ },
+ {
+  "name": "上海政法学院",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "shanghaizhengfaxueyuan",
+   "shzfxy"
+  ]
+ },
+ {
+  "name": "上海海事大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "交通运输工程",
+   "管理科学与工程"
+  ],
+  "search": [
+   "shanghaihaishidaxue",
+   "shhsdx"
+  ]
+ },
+ {
+  "name": "上海理工大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "光学工程",
+   "动力工程及工程热物理",
+   "管理科学与工程"
+  ],
+  "search": [
+   "shanghailigongdaxue",
+   "shlgdx"
+  ]
+ },
+ {
+  "name": "上海电力大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "电气工程"
+  ],
+  "search": [
+   "shanghaidianlidaxue",
+   "shdldx"
+  ]
+ },
+ {
+  "name": "东北电力大学",
+  "city": "吉林市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "电气工程"
+  ],
+  "search": [
+   "dongbeidianlidaxue",
+   "dbdldx"
+  ]
+ },
+ {
+  "name": "东北石油大学",
+  "city": "大庆市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "石油与天然气工程"
+  ],
+  "search": [
+   "dongbeishiyoudaxue",
+   "dbsydx"
+  ]
+ },
+ {
+  "name": "东北财经大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "应用经济学",
+   "工商管理",
+   "统计学"
+  ],
+  "search": [
+   "dongbeicaijingdaxue",
+   "dbcjdx"
+  ]
+ },
+ {
+  "name": "东华理工大学",
+  "city": "抚州市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "donghualigongdaxue",
+   "dhlgdx"
+  ]
+ },
+ {
+  "name": "中北大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "仪器科学与技术"
+  ],
+  "search": [
+   "zhongbeidaxue",
+   "zbdx"
+  ]
+ },
+ {
+  "name": "中南林业科技大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "林学",
+   "生态学"
+  ],
+  "search": [
+   "zhongnanlinyekejidaxue",
+   "znlykjdx"
+  ]
+ },
+ {
+  "name": "中南民族大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "国家民委",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "zhongnanminzudaxue",
+   "znmzdx"
+  ]
+ },
+ {
+  "name": "中原工学院",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "纺织科学与工程"
+  ],
+  "search": [
+   "zhongyuangongxueyuan",
+   "zygxy"
+  ]
+ },
+ {
+  "name": "中国医科大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "zhongguoyikedaxue",
+   "zgykdx"
+  ]
+ },
+ {
+  "name": "中国戏曲学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学"
+  ],
+  "search": [
+   "zhongguoxiquxueyuan",
+   "zgxqxy"
+  ]
+ },
+ {
+  "name": "中国民航大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "交通运输部（中国民用航空局）",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "交通运输工程",
+   "安全科学与工程",
+   "控制科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "zhongguominhangdaxue",
+   "zgmhdx"
+  ]
+ },
+ {
+  "name": "中国计量大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "仪器科学与技术"
+  ],
+  "search": [
+   "zhongguojiliangdaxue",
+   "zgjldx"
+  ]
+ },
+ {
+  "name": "云南中医药大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学"
+  ],
+  "search": [
+   "yunnanzhongyiyaodaxue",
+   "ynzyydx"
+  ]
+ },
+ {
+  "name": "云南农业大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "植物保护",
+   "畜牧学"
+  ],
+  "search": [
+   "yunnannongyedaxue",
+   "ynnydx"
+  ]
+ },
+ {
+  "name": "云南师范大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "地理学"
+  ],
+  "search": [
+   "yunnanshifandaxue",
+   "ynsfdx"
+  ]
+ },
+ {
+  "name": "云南民族大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "yunnanminzudaxue",
+   "ynmzdx"
+  ]
+ },
+ {
+  "name": "云南艺术学院",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学",
+   "美术学"
+  ],
+  "search": [
+   "yunnanyishuxueyuan",
+   "ynysxy"
+  ]
+ },
+ {
+  "name": "云南财经大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "yunnancaijingdaxue",
+   "yncjdx"
+  ]
+ },
+ {
+  "name": "佳木斯大学",
+  "city": "佳木斯市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "材料科学与工程"
+  ],
+  "search": [
+   "jiamusidaxue",
+   "jmsdx"
+  ]
+ },
+ {
+  "name": "信阳师范大学",
+  "city": "信阳市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "xinyangshifandaxue",
+   "xysfdx"
+  ]
+ },
+ {
+  "name": "兰州交通大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "交通运输工程",
+   "土木工程",
+   "环境科学与工程"
+  ],
+  "search": [
+   "lanzhoujiaotongdaxue",
+   "lzjtdx"
+  ]
+ },
+ {
+  "name": "兰州理工大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "lanzhouligongdaxue",
+   "lzlgdx"
+  ]
+ },
+ {
+  "name": "兰州财经大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "统计学"
+  ],
+  "search": [
+   "lanzhoucaijingdaxue",
+   "lzcjdx"
+  ]
+ },
+ {
+  "name": "内蒙古农业大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "草学"
+  ],
+  "search": [
+   "neimenggunongyedaxue",
+   "nmgnydx"
+  ]
+ },
+ {
+  "name": "内蒙古医科大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "neimengguyikedaxue",
+   "nmgykdx"
+  ]
+ },
+ {
+  "name": "内蒙古工业大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "neimenggugongyedaxue",
+   "nmggydx"
+  ]
+ },
+ {
+  "name": "内蒙古师范大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "科学技术史"
+  ],
+  "search": [
+   "neimenggushifandaxue",
+   "nmgsfdx"
+  ]
+ },
+ {
+  "name": "内蒙古科技大学",
+  "city": "包头市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "冶金工程"
+  ],
+  "search": [
+   "neimenggukejidaxue",
+   "nmgkjdx"
+  ]
+ },
+ {
+  "name": "内蒙古财经大学",
+  "city": "呼和浩特市",
+  "province": "内蒙古自治区",
+  "authority": "内蒙古自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "neimenggucaijingdaxue",
+   "nmgcjdx"
+  ]
+ },
+ {
+  "name": "北京信息科技大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "仪器科学与技术"
+  ],
+  "search": [
+   "beijingxinxikejidaxue",
+   "bjxxkjdx"
+  ]
+ },
+ {
+  "name": "北京农学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "园艺学"
+  ],
+  "search": [
+   "beijingnongxueyuan",
+   "bjnxy"
+  ]
+ },
+ {
+  "name": "北京印刷学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "设计学"
+  ],
+  "search": [
+   "beijingyinshuaxueyuan",
+   "bjysxy"
+  ]
+ },
+ {
+  "name": "北京工商大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "食品科学与工程"
+  ],
+  "search": [
+   "beijinggongshangdaxue",
+   "bjgsdx"
+  ]
+ },
+ {
+  "name": "北京建筑大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程",
+   "建筑学"
+  ],
+  "search": [
+   "beijingjianzhudaxue",
+   "bjjzdx"
+  ]
+ },
+ {
+  "name": "北京服装学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "设计学"
+  ],
+  "search": [
+   "beijingfuzhuangxueyuan",
+   "bjfzxy"
+  ]
+ },
+ {
+  "name": "北京物资学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "管理科学与工程"
+  ],
+  "search": [
+   "beijingwuzixueyuan",
+   "bjwzxy"
+  ]
+ },
+ {
+  "name": "北京电影学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学"
+  ],
+  "search": [
+   "beijingdianyingxueyuan",
+   "bjdyxy"
+  ]
+ },
+ {
+  "name": "北京第二外国语学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学",
+   "工商管理"
+  ],
+  "search": [
+   "beijingdierwaiguoyuxueyuan",
+   "bjdewgyxy"
+  ]
+ },
+ {
+  "name": "北京联合大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "软件工程"
+  ],
+  "search": [
+   "beijinglianhedaxue",
+   "bjlhdx"
+  ]
+ },
+ {
+  "name": "北京舞蹈学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "beijingwudaoxueyuan",
+   "bjwdxy"
+  ]
+ },
+ {
+  "name": "北京语言大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "教育部",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "外国语言文学"
+  ],
+  "search": [
+   "beijingyuyandaxue",
+   "bjyydx"
+  ]
+ },
+ {
+  "name": "北华大学",
+  "city": "吉林市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "林学"
+  ],
+  "search": [
+   "beihuadaxue",
+   "bhdx"
+  ]
+ },
+ {
+  "name": "北方工业大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "计算机科学与技术"
+  ],
+  "search": [
+   "beifanggongyedaxue",
+   "bfgydx"
+  ]
+ },
+ {
+  "name": "北方民族大学",
+  "city": "银川市",
+  "province": "宁夏回族自治区",
+  "authority": "国家民委",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "beifangminzudaxue",
+   "bfmzdx"
+  ]
+ },
+ {
+  "name": "华东交通大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "交通运输工程",
+   "控制科学与工程"
+  ],
+  "search": [
+   "huadongjiaotongdaxue",
+   "hdjtdx"
+  ]
+ },
+ {
+  "name": "华东政法大学",
+  "city": "上海市",
+  "province": "上海市",
+  "authority": "上海市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "huadongzhengfadaxue",
+   "hdzfdx"
+  ]
+ },
+ {
+  "name": "华侨大学",
+  "city": "泉州市",
+  "province": "福建省",
+  "authority": "中央统战部",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "huaqiaodaxue",
+   "hqdx"
+  ]
+ },
+ {
+  "name": "华北水利水电大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "水利工程"
+  ],
+  "search": [
+   "huabeishuilishuidiandaxue",
+   "hbslsddx"
+  ]
+ },
+ {
+  "name": "华北理工大学",
+  "city": "唐山市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "冶金工程"
+  ],
+  "search": [
+   "huabeiligongdaxue",
+   "hblgdx"
+  ]
+ },
+ {
+  "name": "南京体育学院",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "nanjingtiyuxueyuan",
+   "njtyxy"
+  ]
+ },
+ {
+  "name": "南京审计大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "nanjingshenjidaxue",
+   "njsjdx"
+  ]
+ },
+ {
+  "name": "南京工业大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "nanjinggongyedaxue",
+   "njgydx"
+  ]
+ },
+ {
+  "name": "南京艺术学院",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学",
+   "设计学",
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "nanjingyishuxueyuan",
+   "njysxy"
+  ]
+ },
+ {
+  "name": "南京财经大学",
+  "city": "南京市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "nanjingcaijingdaxue",
+   "njcjdx"
+  ]
+ },
+ {
+  "name": "南华大学",
+  "city": "衡阳市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "核科学与技术"
+  ],
+  "search": [
+   "nanhuadaxue",
+   "nhdx"
+  ]
+ },
+ {
+  "name": "南宁师范大学",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "nanningshifandaxue",
+   "nnsfdx"
+  ]
+ },
+ {
+  "name": "南方医科大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合",
+   "公共卫生与预防医学",
+   "基础医学"
+  ],
+  "search": [
+   "nanfangyikedaxue",
+   "nfykdx"
+  ]
+ },
+ {
+  "name": "南昌航空大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "环境科学与工程"
+  ],
+  "search": [
+   "nanchanghangkongdaxue",
+   "nchkdx"
+  ]
+ },
+ {
+  "name": "南通大学",
+  "city": "南通市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "基础医学"
+  ],
+  "search": [
+   "nantongdaxue",
+   "ntdx"
+  ]
+ },
+ {
+  "name": "吉林体育学院",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "jilintiyuxueyuan",
+   "jltyxy"
+  ]
+ },
+ {
+  "name": "吉林农业大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "兽医学"
+  ],
+  "search": [
+   "jilinnongyedaxue",
+   "jlnydx"
+  ]
+ },
+ {
+  "name": "吉林师范大学",
+  "city": "四平市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "哲学",
+   "教育学",
+   "数学",
+   "物理学"
+  ],
+  "search": [
+   "jilinshifandaxue",
+   "jlsfdx"
+  ]
+ },
+ {
+  "name": "吉林建筑大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程",
+   "建筑学"
+  ],
+  "search": [
+   "jilinjianzhudaxue",
+   "jljzdx"
+  ]
+ },
+ {
+  "name": "吉林艺术学院",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学",
+   "美术学",
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "jilinyishuxueyuan",
+   "jlysxy"
+  ]
+ },
+ {
+  "name": "吉林财经大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "jilincaijingdaxue",
+   "jlcjdx"
+  ]
+ },
+ {
+  "name": "吉首大学",
+  "city": "湘西土家族苗族自治州",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学",
+   "哲学"
+  ],
+  "search": [
+   "jishoudaxue",
+   "jsdx"
+  ]
+ },
+ {
+  "name": "哈尔滨医科大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "公共卫生与预防医学"
+  ],
+  "search": [
+   "haerbinyikedaxue",
+   "hebykdx"
+  ]
+ },
+ {
+  "name": "哈尔滨商业大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "haerbinshangyedaxue",
+   "hebsydx"
+  ]
+ },
+ {
+  "name": "哈尔滨师范大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "haerbinshifandaxue",
+   "hebsfdx"
+  ]
+ },
+ {
+  "name": "哈尔滨理工大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "机械工程",
+   "电气工程",
+   "管理科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "haerbinligongdaxue",
+   "heblgdx"
+  ]
+ },
+ {
+  "name": "哈尔滨音乐学院",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "haerbinyinyuexueyuan",
+   "hebyyxy"
+  ]
+ },
+ {
+  "name": "四川外国语大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "sichuanwaiguoyudaxue",
+   "scwgydx"
+  ]
+ },
+ {
+  "name": "四川师范大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "教育学"
+  ],
+  "search": [
+   "sichuanshifandaxue",
+   "scsfdx"
+  ]
+ },
+ {
+  "name": "四川美术学院",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "sichuanmeishuxueyuan",
+   "scmsxy"
+  ]
+ },
+ {
+  "name": "四川轻化工大学",
+  "city": "自贡市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "管理科学与工程"
+  ],
+  "search": [
+   "sichuanqinghuagongdaxue",
+   "scqhgdx"
+  ]
+ },
+ {
+  "name": "四川音乐学院",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "sichuanyinyuexueyuan",
+   "scyyxy"
+  ]
+ },
+ {
+  "name": "大连交通大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "机械工程"
+  ],
+  "search": [
+   "dalianjiaotongdaxue",
+   "dljtdx"
+  ]
+ },
+ {
+  "name": "大连医科大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合"
+  ],
+  "search": [
+   "dalianyikedaxue",
+   "dlykdx"
+  ]
+ },
+ {
+  "name": "大连外国语大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "dalianwaiguoyudaxue",
+   "dlwgydx"
+  ]
+ },
+ {
+  "name": "大连大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "软件工程"
+  ],
+  "search": [
+   "daliandaxue",
+   "dldx"
+  ]
+ },
+ {
+  "name": "大连工业大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "食品科学与工程"
+  ],
+  "search": [
+   "daliangongyedaxue",
+   "dlgydx"
+  ]
+ },
+ {
+  "name": "大连海洋大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "水产"
+  ],
+  "search": [
+   "dalianhaiyangdaxue",
+   "dlhydx"
+  ]
+ },
+ {
+  "name": "天津体育学院",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "tianjintiyuxueyuan",
+   "tjtyxy"
+  ]
+ },
+ {
+  "name": "天津农学院",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "水产"
+  ],
+  "search": [
+   "tianjinnongxueyuan",
+   "tjnxy"
+  ]
+ },
+ {
+  "name": "天津商业大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "tianjinshangyedaxue",
+   "tjsydx"
+  ]
+ },
+ {
+  "name": "天津城建大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "tianjinchengjiandaxue",
+   "tjcjdx"
+  ]
+ },
+ {
+  "name": "天津外国语大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "tianjinwaiguoyudaxue",
+   "tjwgydx"
+  ]
+ },
+ {
+  "name": "天津师范大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "世界史",
+   "心理学",
+   "政治学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "tianjinshifandaxue",
+   "tjsfdx"
+  ]
+ },
+ {
+  "name": "天津理工大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "管理科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "tianjinligongdaxue",
+   "tjlgdx"
+  ]
+ },
+ {
+  "name": "天津科技大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "轻工技术与工程",
+   "食品科学与工程"
+  ],
+  "search": [
+   "tianjinkejidaxue",
+   "tjkjdx"
+  ]
+ },
+ {
+  "name": "天津美术学院",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "tianjinmeishuxueyuan",
+   "tjmsxy"
+  ]
+ },
+ {
+  "name": "天津职业技术师范大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程",
+   "教育学",
+   "机械工程"
+  ],
+  "search": [
+   "tianjinzhiyejishushifandaxue",
+   "tjzyjssfdx"
+  ]
+ },
+ {
+  "name": "天津财经大学",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "tianjincaijingdaxue",
+   "tjcjdx"
+  ]
+ },
+ {
+  "name": "天津音乐学院",
+  "city": "天津市",
+  "province": "天津市",
+  "authority": "天津市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "tianjinyinyuexueyuan",
+   "tjyyxy"
+  ]
+ },
+ {
+  "name": "太原科技大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "机械工程"
+  ],
+  "search": [
+   "taiyuankejidaxue",
+   "tykjdx"
+  ]
+ },
+ {
+  "name": "宁夏医科大学",
+  "city": "银川市",
+  "province": "宁夏回族自治区",
+  "authority": "宁夏回族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "ningxiayikedaxue",
+   "nxykdx"
+  ]
+ },
+ {
+  "name": "安徽中医药大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "anhuizhongyiyaodaxue",
+   "ahzyydx"
+  ]
+ },
+ {
+  "name": "安徽农业大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "生物学"
+  ],
+  "search": [
+   "anhuinongyedaxue",
+   "ahnydx"
+  ]
+ },
+ {
+  "name": "安徽医科大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "公共卫生与预防医学",
+   "药学"
+  ],
+  "search": [
+   "anhuiyikedaxue",
+   "ahykdx"
+  ]
+ },
+ {
+  "name": "安徽工业大学",
+  "city": "马鞍山市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "材料科学与工程"
+  ],
+  "search": [
+   "anhuigongyedaxue",
+   "ahgydx"
+  ]
+ },
+ {
+  "name": "安徽工程大学",
+  "city": "芜湖市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程"
+  ],
+  "search": [
+   "anhuigongchengdaxue",
+   "ahgcdx"
+  ]
+ },
+ {
+  "name": "安徽师范大学",
+  "city": "芜湖市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "anhuishifandaxue",
+   "ahsfdx"
+  ]
+ },
+ {
+  "name": "安徽建筑大学",
+  "city": "合肥市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "城乡规划学"
+  ],
+  "search": [
+   "anhuijianzhudaxue",
+   "ahjzdx"
+  ]
+ },
+ {
+  "name": "安徽理工大学",
+  "city": "淮南市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程"
+  ],
+  "search": [
+   "anhuiligongdaxue",
+   "ahlgdx"
+  ]
+ },
+ {
+  "name": "安徽财经大学",
+  "city": "蚌埠市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "anhuicaijingdaxue",
+   "ahcjdx"
+  ]
+ },
+ {
+  "name": "山东中医药大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学"
+  ],
+  "search": [
+   "shandongzhongyiyaodaxue",
+   "sdzyydx"
+  ]
+ },
+ {
+  "name": "山东体育学院",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "shandongtiyuxueyuan",
+   "sdtyxy"
+  ]
+ },
+ {
+  "name": "山东农业大学",
+  "city": "泰安市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "作物学",
+   "园艺学"
+  ],
+  "search": [
+   "shandongnongyedaxue",
+   "sdnydx"
+  ]
+ },
+ {
+  "name": "山东工艺美术学院",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "设计学"
+  ],
+  "search": [
+   "shandonggongyimeishuxueyuan",
+   "sdgymsxy"
+  ]
+ },
+ {
+  "name": "山东师范大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "shandongshifandaxue",
+   "sdsfdx"
+  ]
+ },
+ {
+  "name": "山东建筑大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程",
+   "城乡规划学",
+   "建筑学"
+  ],
+  "search": [
+   "shandongjianzhudaxue",
+   "sdjzdx"
+  ]
+ },
+ {
+  "name": "山东理工大学",
+  "city": "淄博市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "机械工程"
+  ],
+  "search": [
+   "shandongligongdaxue",
+   "sdlgdx"
+  ]
+ },
+ {
+  "name": "山东科技大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程",
+   "控制科学与工程",
+   "测绘科学与技术",
+   "矿业工程"
+  ],
+  "search": [
+   "shandongkejidaxue",
+   "sdkjdx"
+  ]
+ },
+ {
+  "name": "山东财经大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "shandongcaijingdaxue",
+   "sdcjdx"
+  ]
+ },
+ {
+  "name": "山西农业大学",
+  "city": "晋中市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "兽医学"
+  ],
+  "search": [
+   "shanxinongyedaxue",
+   "sxnydx"
+  ]
+ },
+ {
+  "name": "山西医科大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "生物学"
+  ],
+  "search": [
+   "shanxiyikedaxue",
+   "sxykdx"
+  ]
+ },
+ {
+  "name": "山西师范大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "戏剧与影视学"
+  ],
+  "search": [
+   "shanxishifandaxue",
+   "sxsfdx"
+  ]
+ },
+ {
+  "name": "山西财经大学",
+  "city": "太原市",
+  "province": "山西省",
+  "authority": "山西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "shanxicaijingdaxue",
+   "sxcjdx"
+  ]
+ },
+ {
+  "name": "常州大学",
+  "city": "常州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "changzhoudaxue",
+   "czdx"
+  ]
+ },
+ {
+  "name": "广东医科大学",
+  "city": "湛江市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "guangdongyikedaxue",
+   "gdykdx"
+  ]
+ },
+ {
+  "name": "广东外语外贸大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "guangdongwaiyuwaimaodaxue",
+   "gdwywmdx"
+  ]
+ },
+ {
+  "name": "广东工业大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程"
+  ],
+  "search": [
+   "guangdonggongyedaxue",
+   "gdgydx"
+  ]
+ },
+ {
+  "name": "广东海洋大学",
+  "city": "湛江市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "水产",
+   "食品科学与工程"
+  ],
+  "search": [
+   "guangdonghaiyangdaxue",
+   "gdhydx"
+  ]
+ },
+ {
+  "name": "广东药科大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "guangdongyaokedaxue",
+   "gdykdx"
+  ]
+ },
+ {
+  "name": "广东财经大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "法学"
+  ],
+  "search": [
+   "guangdongcaijingdaxue",
+   "gdcjdx"
+  ]
+ },
+ {
+  "name": "广州体育学院",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "guangzhoutiyuxueyuan",
+   "gztyxy"
+  ]
+ },
+ {
+  "name": "广州大学",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "guangzhoudaxue",
+   "gzdx"
+  ]
+ },
+ {
+  "name": "广州美术学院",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学",
+   "设计学"
+  ],
+  "search": [
+   "guangzhoumeishuxueyuan",
+   "gzmsxy"
+  ]
+ },
+ {
+  "name": "广西中医药大学",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学"
+  ],
+  "search": [
+   "guangxizhongyiyaodaxue",
+   "gxzyydx"
+  ]
+ },
+ {
+  "name": "广西医科大学",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "公共卫生与预防医学",
+   "口腔医学",
+   "基础医学",
+   "护理学",
+   "药学"
+  ],
+  "search": [
+   "guangxiyikedaxue",
+   "gxykdx"
+  ]
+ },
+ {
+  "name": "广西师范大学",
+  "city": "桂林市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "guangxishifandaxue",
+   "gxsfdx"
+  ]
+ },
+ {
+  "name": "广西民族大学",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "guangximinzudaxue",
+   "gxmzdx"
+  ]
+ },
+ {
+  "name": "广西艺术学院",
+  "city": "南宁市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "guangxiyishuxueyuan",
+   "gxysxy"
+  ]
+ },
+ {
+  "name": "延安大学",
+  "city": "延安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "yanandaxue",
+   "yadx"
+  ]
+ },
+ {
+  "name": "徐州医科大学",
+  "city": "徐州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "基础医学",
+   "药学"
+  ],
+  "search": [
+   "xuzhouyikedaxue",
+   "xzykdx"
+  ]
+ },
+ {
+  "name": "成都体育学院",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "chengdutiyuxueyuan",
+   "cdtyxy"
+  ]
+ },
+ {
+  "name": "成都信息工程大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "信息与通信工程",
+   "计算机科学与技术",
+   "软件工程"
+  ],
+  "search": [
+   "chengduxinxigongchengdaxue",
+   "cdxxgcdx"
+  ]
+ },
+ {
+  "name": "成都大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "chengdudaxue",
+   "cddx"
+  ]
+ },
+ {
+  "name": "扬州大学",
+  "city": "扬州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "兽医学"
+  ],
+  "search": [
+   "yangzhoudaxue",
+   "yzdx"
+  ]
+ },
+ {
+  "name": "新疆农业大学",
+  "city": "乌鲁木齐市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆维吾尔自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "草学"
+  ],
+  "search": [
+   "xinjiangnongyedaxue",
+   "xjnydx"
+  ]
+ },
+ {
+  "name": "新疆医科大学",
+  "city": "乌鲁木齐市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆维吾尔自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "xinjiangyikedaxue",
+   "xjykdx"
+  ]
+ },
+ {
+  "name": "新疆师范大学",
+  "city": "乌鲁木齐市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆维吾尔自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "xinjiangshifandaxue",
+   "xjsfdx"
+  ]
+ },
+ {
+  "name": "新疆财经大学",
+  "city": "乌鲁木齐市",
+  "province": "新疆维吾尔自治区",
+  "authority": "新疆维吾尔自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "xinjiangcaijingdaxue",
+   "xjcjdx"
+  ]
+ },
+ {
+  "name": "昆明医科大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "kunmingyikedaxue",
+   "kmykdx"
+  ]
+ },
+ {
+  "name": "昆明理工大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "冶金工程",
+   "环境科学与工程"
+  ],
+  "search": [
+   "kunmingligongdaxue",
+   "kmlgdx"
+  ]
+ },
+ {
+  "name": "星海音乐学院",
+  "city": "广州市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "xinghaiyinyuexueyuan",
+   "xhyyxy"
+  ]
+ },
+ {
+  "name": "景德镇陶瓷大学",
+  "city": "景德镇市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学",
+   "设计学"
+  ],
+  "search": [
+   "jingdezhentaocidaxue",
+   "jdztcdx"
+  ]
+ },
+ {
+  "name": "曲阜师范大学",
+  "city": "济宁市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "qufushifandaxue",
+   "qfsfdx"
+  ]
+ },
+ {
+  "name": "杭州师范大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学",
+   "艺术学理论"
+  ],
+  "search": [
+   "hangzhoushifandaxue",
+   "hzsfdx"
+  ]
+ },
+ {
+  "name": "杭州电子科技大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程",
+   "电子科学与技术",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "hangzhoudianzikejidaxue",
+   "hzdzkjdx"
+  ]
+ },
+ {
+  "name": "桂林医科大学",
+  "city": "桂林市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "基础医学"
+  ],
+  "search": [
+   "guilinyikedaxue",
+   "glykdx"
+  ]
+ },
+ {
+  "name": "桂林理工大学",
+  "city": "桂林市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "环境科学与工程"
+  ],
+  "search": [
+   "guilinligongdaxue",
+   "gllgdx"
+  ]
+ },
+ {
+  "name": "桂林电子科技大学",
+  "city": "桂林市",
+  "province": "广西壮族自治区",
+  "authority": "广西壮族自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "仪器科学与技术",
+   "信息与通信工程",
+   "机械工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "guilindianzikejidaxue",
+   "gldzkjdx"
+  ]
+ },
+ {
+  "name": "武汉体育学院",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "wuhantiyuxueyuan",
+   "whtyxy"
+  ]
+ },
+ {
+  "name": "武汉工程大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "wuhangongchengdaxue",
+   "whgcdx"
+  ]
+ },
+ {
+  "name": "武汉科技大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "冶金工程",
+   "化学工程与技术",
+   "控制科学与工程",
+   "机械工程",
+   "材料科学与工程"
+  ],
+  "search": [
+   "wuhankejidaxue",
+   "whkjdx"
+  ]
+ },
+ {
+  "name": "武汉纺织大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "纺织科学与工程",
+   "设计学"
+  ],
+  "search": [
+   "wuhanfangzhidaxue",
+   "whfzdx"
+  ]
+ },
+ {
+  "name": "武汉轻工大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "食品科学与工程"
+  ],
+  "search": [
+   "wuhanqinggongdaxue",
+   "whqgdx"
+  ]
+ },
+ {
+  "name": "汕头大学",
+  "city": "汕头市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "数学",
+   "生物学"
+  ],
+  "search": [
+   "shantoudaxue",
+   "stdx"
+  ]
+ },
+ {
+  "name": "江汉大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "jianghandaxue",
+   "jhdx"
+  ]
+ },
+ {
+  "name": "江苏大学",
+  "city": "镇江市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "农业工程"
+  ],
+  "search": [
+   "jiangsudaxue",
+   "jsdx"
+  ]
+ },
+ {
+  "name": "江苏师范大学",
+  "city": "徐州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "教育学"
+  ],
+  "search": [
+   "jiangsushifandaxue",
+   "jssfdx"
+  ]
+ },
+ {
+  "name": "江苏科技大学",
+  "city": "镇江市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "材料科学与工程",
+   "管理科学与工程"
+  ],
+  "search": [
+   "jiangsukejidaxue",
+   "jskjdx"
+  ]
+ },
+ {
+  "name": "江西中医药大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中药学"
+  ],
+  "search": [
+   "jiangxizhongyiyaodaxue",
+   "jxzyydx"
+  ]
+ },
+ {
+  "name": "江西农业大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "畜牧学"
+  ],
+  "search": [
+   "jiangxinongyedaxue",
+   "jxnydx"
+  ]
+ },
+ {
+  "name": "江西师范大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "jiangxishifandaxue",
+   "jxsfdx"
+  ]
+ },
+ {
+  "name": "江西理工大学",
+  "city": "赣州市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "冶金工程"
+  ],
+  "search": [
+   "jiangxiligongdaxue",
+   "jxlgdx"
+  ]
+ },
+ {
+  "name": "江西财经大学",
+  "city": "南昌市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "jiangxicaijingdaxue",
+   "jxcjdx"
+  ]
+ },
+ {
+  "name": "沈阳体育学院",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "shenyangtiyuxueyuan",
+   "sytyxy"
+  ]
+ },
+ {
+  "name": "沈阳农业大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "园艺学"
+  ],
+  "search": [
+   "shenyangnongyedaxue",
+   "synydx"
+  ]
+ },
+ {
+  "name": "沈阳化工大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "shenyanghuagongdaxue",
+   "syhgdx"
+  ]
+ },
+ {
+  "name": "沈阳大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "环境科学与工程"
+  ],
+  "search": [
+   "shenyangdaxue",
+   "sydx"
+  ]
+ },
+ {
+  "name": "沈阳工业大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "电气工程"
+  ],
+  "search": [
+   "shenyanggongyedaxue",
+   "sygydx"
+  ]
+ },
+ {
+  "name": "沈阳师范大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学"
+  ],
+  "search": [
+   "shenyangshifandaxue",
+   "sysfdx"
+  ]
+ },
+ {
+  "name": "沈阳建筑大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "shenyangjianzhudaxue",
+   "syjzdx"
+  ]
+ },
+ {
+  "name": "沈阳理工大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "机械工程"
+  ],
+  "search": [
+   "shenyangligongdaxue",
+   "sylgdx"
+  ]
+ },
+ {
+  "name": "沈阳航空航天大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "航空宇航科学与技术",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "shenyanghangkonghangtiandaxue",
+   "syhkhtdx"
+  ]
+ },
+ {
+  "name": "沈阳药科大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "shenyangyaokedaxue",
+   "syykdx"
+  ]
+ },
+ {
+  "name": "沈阳音乐学院",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "shenyangyinyuexueyuan",
+   "syyyxy"
+  ]
+ },
+ {
+  "name": "河北中医药大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合"
+  ],
+  "search": [
+   "hebeizhongyiyaodaxue",
+   "hbzyydx"
+  ]
+ },
+ {
+  "name": "河北农业大学",
+  "city": "保定市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "作物学",
+   "园艺学",
+   "林学",
+   "生物学",
+   "食品科学与工程"
+  ],
+  "search": [
+   "hebeinongyedaxue",
+   "hbnydx"
+  ]
+ },
+ {
+  "name": "河北医科大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合",
+   "临床医学",
+   "基础医学",
+   "药学"
+  ],
+  "search": [
+   "hebeiyikedaxue",
+   "hbykdx"
+  ]
+ },
+ {
+  "name": "河北地质大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "hebeidizhidaxue",
+   "hbdzdx"
+  ]
+ },
+ {
+  "name": "河北大学",
+  "city": "保定市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "新闻传播学"
+  ],
+  "search": [
+   "hebeidaxue",
+   "hbdx"
+  ]
+ },
+ {
+  "name": "河北工程大学",
+  "city": "邯郸市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "计算机科学与技术"
+  ],
+  "search": [
+   "hebeigongchengdaxue",
+   "hbgcdx"
+  ]
+ },
+ {
+  "name": "河北师范大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "数学",
+   "生态学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "hebeishifandaxue",
+   "hbsfdx"
+  ]
+ },
+ {
+  "name": "河北科技大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "hebeikejidaxue",
+   "hbkjdx"
+  ]
+ },
+ {
+  "name": "河北经贸大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "hebeijingmaodaxue",
+   "hbjmdx"
+  ]
+ },
+ {
+  "name": "河南中医药大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "henanzhongyiyaodaxue",
+   "hnzyydx"
+  ]
+ },
+ {
+  "name": "河南农业大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "作物学",
+   "兽医学",
+   "农业工程"
+  ],
+  "search": [
+   "henannongyedaxue",
+   "hnnydx"
+  ]
+ },
+ {
+  "name": "河南医药大学",
+  "city": "新乡市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "基础医学"
+  ],
+  "search": [
+   "henanyiyaodaxue",
+   "hnyydx"
+  ]
+ },
+ {
+  "name": "河南工业大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "食品科学与工程"
+  ],
+  "search": [
+   "henangongyedaxue",
+   "hngydx"
+  ]
+ },
+ {
+  "name": "河南师范大学",
+  "city": "新乡市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学",
+   "物理学",
+   "生物学"
+  ],
+  "search": [
+   "henanshifandaxue",
+   "hnsfdx"
+  ]
+ },
+ {
+  "name": "河南理工大学",
+  "city": "焦作市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程"
+  ],
+  "search": [
+   "henanligongdaxue",
+   "hnlgdx"
+  ]
+ },
+ {
+  "name": "河南科技大学",
+  "city": "洛阳市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程",
+   "机械工程",
+   "材料科学与工程"
+  ],
+  "search": [
+   "henankejidaxue",
+   "hnkjdx"
+  ]
+ },
+ {
+  "name": "河南财经政法大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "henancaijingzhengfadaxue",
+   "hncjzfdx"
+  ]
+ },
+ {
+  "name": "济南大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "jinandaxue",
+   "jndx"
+  ]
+ },
+ {
+  "name": "浙江中医药大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "zhejiangzhongyiyaodaxue",
+   "zjzyydx"
+  ]
+ },
+ {
+  "name": "浙江农林大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "林学"
+  ],
+  "search": [
+   "zhejiangnonglindaxue",
+   "zjnldx"
+  ]
+ },
+ {
+  "name": "浙江工业大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "zhejianggongyedaxue",
+   "zjgydx"
+  ]
+ },
+ {
+  "name": "浙江工商大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "统计学"
+  ],
+  "search": [
+   "zhejianggongshangdaxue",
+   "zjgsdx"
+  ]
+ },
+ {
+  "name": "浙江师范大学",
+  "city": "金华市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "教育学",
+   "数学"
+  ],
+  "search": [
+   "zhejiangshifandaxue",
+   "zjsfdx"
+  ]
+ },
+ {
+  "name": "浙江海洋大学",
+  "city": "舟山市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "海洋科学"
+  ],
+  "search": [
+   "zhejianghaiyangdaxue",
+   "zjhydx"
+  ]
+ },
+ {
+  "name": "浙江理工大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "机械工程",
+   "纺织科学与工程"
+  ],
+  "search": [
+   "zhejiangligongdaxue",
+   "zjlgdx"
+  ]
+ },
+ {
+  "name": "浙江财经大学",
+  "city": "杭州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "应用经济学"
+  ],
+  "search": [
+   "zhejiangcaijingdaxue",
+   "zjcjdx"
+  ]
+ },
+ {
+  "name": "海南师范大学",
+  "city": "海口市",
+  "province": "海南省",
+  "authority": "海南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "hainanshifandaxue",
+   "hnsfdx"
+  ]
+ },
+ {
+  "name": "淮北师范大学",
+  "city": "淮北市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学"
+  ],
+  "search": [
+   "huaibeishifandaxue",
+   "hbsfdx"
+  ]
+ },
+ {
+  "name": "深圳大学",
+  "city": "深圳市",
+  "province": "广东省",
+  "authority": "广东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "光学工程"
+  ],
+  "search": [
+   "shenzhendaxue",
+   "szdx"
+  ]
+ },
+ {
+  "name": "渤海大学",
+  "city": "锦州市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程",
+   "教育学",
+   "食品科学与工程",
+   "马克思主义理论"
+  ],
+  "search": [
+   "bohaidaxue",
+   "bhdx"
+  ]
+ },
+ {
+  "name": "温州医科大学",
+  "city": "温州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "药学"
+  ],
+  "search": [
+   "wenzhouyikedaxue",
+   "wzykdx"
+  ]
+ },
+ {
+  "name": "温州大学",
+  "city": "温州市",
+  "province": "浙江省",
+  "authority": "浙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "wenzhoudaxue",
+   "wzdx"
+  ]
+ },
+ {
+  "name": "湖北中医药大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中药学"
+  ],
+  "search": [
+   "hubeizhongyiyaodaxue",
+   "hbzyydx"
+  ]
+ },
+ {
+  "name": "湖北大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "生物学"
+  ],
+  "search": [
+   "hubeidaxue",
+   "hbdx"
+  ]
+ },
+ {
+  "name": "湖北工业大学",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "设计学",
+   "轻工技术与工程"
+  ],
+  "search": [
+   "hubeigongyedaxue",
+   "hbgydx"
+  ]
+ },
+ {
+  "name": "湖北师范大学",
+  "city": "黄石市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学",
+   "教育学",
+   "数学"
+  ],
+  "search": [
+   "hubeishifandaxue",
+   "hbsfdx"
+  ]
+ },
+ {
+  "name": "湖北民族大学",
+  "city": "恩施土家族苗族自治州",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "hubeiminzudaxue",
+   "hbmzdx"
+  ]
+ },
+ {
+  "name": "湖北美术学院",
+  "city": "武汉市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "hubeimeishuxueyuan",
+   "hbmsxy"
+  ]
+ },
+ {
+  "name": "湖南中医药大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学"
+  ],
+  "search": [
+   "hunanzhongyiyaodaxue",
+   "hnzyydx"
+  ]
+ },
+ {
+  "name": "湖南农业大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "作物学",
+   "园艺学"
+  ],
+  "search": [
+   "hunannongyedaxue",
+   "hnnydx"
+  ]
+ },
+ {
+  "name": "湖南工业大学",
+  "city": "株洲市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "设计学"
+  ],
+  "search": [
+   "hunangongyedaxue",
+   "hngydx"
+  ]
+ },
+ {
+  "name": "湖南工商大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "hunangongshangdaxue",
+   "hngsdx"
+  ]
+ },
+ {
+  "name": "湖南科技大学",
+  "city": "湘潭市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "hunankejidaxue",
+   "hnkjdx"
+  ]
+ },
+ {
+  "name": "烟台大学",
+  "city": "烟台市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "yantaidaxue",
+   "ytdx"
+  ]
+ },
+ {
+  "name": "燕山大学",
+  "city": "秦皇岛市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "机械工程"
+  ],
+  "search": [
+   "yanshandaxue",
+   "ysdx"
+  ]
+ },
+ {
+  "name": "甘肃中医药大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "gansuzhongyiyaodaxue",
+   "gszyydx"
+  ]
+ },
+ {
+  "name": "甘肃农业大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "草学"
+  ],
+  "search": [
+   "gansunongyedaxue",
+   "gsnydx"
+  ]
+ },
+ {
+  "name": "甘肃政法大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "gansuzhengfadaxue",
+   "gszfdx"
+  ]
+ },
+ {
+  "name": "石家庄铁道大学",
+  "city": "石家庄市",
+  "province": "河北省",
+  "authority": "河北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "shijiazhuangtiedaodaxue",
+   "sjztddx"
+  ]
+ },
+ {
+  "name": "福建中医药大学",
+  "city": "福州市",
+  "province": "福建省",
+  "authority": "福建省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合"
+  ],
+  "search": [
+   "fujianzhongyiyaodaxue",
+   "fjzyydx"
+  ]
+ },
+ {
+  "name": "福建农林大学",
+  "city": "福州市",
+  "province": "福建省",
+  "authority": "福建省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "林学",
+   "植物保护",
+   "生态学",
+   "风景园林学"
+  ],
+  "search": [
+   "fujiannonglindaxue",
+   "fjnldx"
+  ]
+ },
+ {
+  "name": "福建师范大学",
+  "city": "福州市",
+  "province": "福建省",
+  "authority": "福建省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学",
+   "音乐与舞蹈学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "fujianshifandaxue",
+   "fjsfdx"
+  ]
+ },
+ {
+  "name": "聊城大学",
+  "city": "聊城市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "世界史",
+   "政治学",
+   "软件工程"
+  ],
+  "search": [
+   "liaochengdaxue",
+   "lcdx"
+  ]
+ },
+ {
+  "name": "苏州科技大学",
+  "city": "苏州市",
+  "province": "江苏省",
+  "authority": "江苏省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "城乡规划学"
+  ],
+  "search": [
+   "suzhoukejidaxue",
+   "szkjdx"
+  ]
+ },
+ {
+  "name": "蚌埠医科大学",
+  "city": "蚌埠市",
+  "province": "安徽省",
+  "authority": "安徽省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "基础医学"
+  ],
+  "search": [
+   "bengbuyikedaxue",
+   "bbykdx"
+  ]
+ },
+ {
+  "name": "西北师范大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "甘肃省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学"
+  ],
+  "search": [
+   "xibeishifandaxue",
+   "xbsfdx"
+  ]
+ },
+ {
+  "name": "西北政法大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "xibeizhengfadaxue",
+   "xbzfdx"
+  ]
+ },
+ {
+  "name": "西北民族大学",
+  "city": "兰州市",
+  "province": "甘肃省",
+  "authority": "国家民委",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中国语言文学",
+   "民族学"
+  ],
+  "search": [
+   "xibeiminzudaxue",
+   "xbmzdx"
+  ]
+ },
+ {
+  "name": "西华大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "xihuadaxue",
+   "xhdx"
+  ]
+ },
+ {
+  "name": "西华师范大学",
+  "city": "南充市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "政治学"
+  ],
+  "search": [
+   "xihuashifandaxue",
+   "xhsfdx"
+  ]
+ },
+ {
+  "name": "西南医科大学",
+  "city": "泸州市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "xinanyikedaxue",
+   "xnykdx"
+  ]
+ },
+ {
+  "name": "西南政法大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "法学"
+  ],
+  "search": [
+   "xinanzhengfadaxue",
+   "xnzfdx"
+  ]
+ },
+ {
+  "name": "西南林业大学",
+  "city": "昆明市",
+  "province": "云南省",
+  "authority": "云南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "林学"
+  ],
+  "search": [
+   "xinanlinyedaxue",
+   "xnlydx"
+  ]
+ },
+ {
+  "name": "西南民族大学",
+  "city": "成都市",
+  "province": "四川省",
+  "authority": "国家民委",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "xinanminzudaxue",
+   "xnmzdx"
+  ]
+ },
+ {
+  "name": "西南科技大学",
+  "city": "绵阳市",
+  "province": "四川省",
+  "authority": "四川省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "环境科学与工程"
+  ],
+  "search": [
+   "xinankejidaxue",
+   "xnkjdx"
+  ]
+ },
+ {
+  "name": "西安体育学院",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "xiantiyuxueyuan",
+   "xatyxy"
+  ]
+ },
+ {
+  "name": "西安外国语大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "xianwaiguoyudaxue",
+   "xawgydx"
+  ]
+ },
+ {
+  "name": "西安工业大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "光学工程"
+  ],
+  "search": [
+   "xiangongyedaxue",
+   "xagydx"
+  ]
+ },
+ {
+  "name": "西安工程大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "纺织科学与工程"
+  ],
+  "search": [
+   "xiangongchengdaxue",
+   "xagcdx"
+  ]
+ },
+ {
+  "name": "西安建筑科技大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程",
+   "城乡规划学",
+   "建筑学",
+   "环境科学与工程",
+   "风景园林学"
+  ],
+  "search": [
+   "xianjianzhukejidaxue",
+   "xajzkjdx"
+  ]
+ },
+ {
+  "name": "西安理工大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程",
+   "水利工程",
+   "管理科学与工程"
+  ],
+  "search": [
+   "xianligongdaxue",
+   "xalgdx"
+  ]
+ },
+ {
+  "name": "西安石油大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "石油与天然气工程"
+  ],
+  "search": [
+   "xianshiyoudaxue",
+   "xasydx"
+  ]
+ },
+ {
+  "name": "西安科技大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程"
+  ],
+  "search": [
+   "xiankejidaxue",
+   "xakjdx"
+  ]
+ },
+ {
+  "name": "西安美术学院",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "xianmeishuxueyuan",
+   "xamsxy"
+  ]
+ },
+ {
+  "name": "西安财经大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "xiancaijingdaxue",
+   "xacjdx"
+  ]
+ },
+ {
+  "name": "西安邮电大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "信息与通信工程"
+  ],
+  "search": [
+   "xianyoudiandaxue",
+   "xayddx"
+  ]
+ },
+ {
+  "name": "西安音乐学院",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "音乐与舞蹈学"
+  ],
+  "search": [
+   "xianyinyuexueyuan",
+   "xayyxy"
+  ]
+ },
+ {
+  "name": "西藏民族大学",
+  "city": "咸阳市",
+  "province": "西藏自治区",
+  "authority": "西藏自治区",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "民族学"
+  ],
+  "search": [
+   "xizangminzudaxue",
+   "xzmzdx"
+  ]
+ },
+ {
+  "name": "贵州中医药大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "guizhouzhongyiyaodaxue",
+   "gzzyydx"
+  ]
+ },
+ {
+  "name": "贵州医科大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "基础医学",
+   "药学"
+  ],
+  "search": [
+   "guizhouyikedaxue",
+   "gzykdx"
+  ]
+ },
+ {
+  "name": "贵州师范大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "马克思主义理论"
+  ],
+  "search": [
+   "guizhoushifandaxue",
+   "gzsfdx"
+  ]
+ },
+ {
+  "name": "贵州民族大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "社会学"
+  ],
+  "search": [
+   "guizhouminzudaxue",
+   "gzmzdx"
+  ]
+ },
+ {
+  "name": "贵州财经大学",
+  "city": "贵阳市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "guizhoucaijingdaxue",
+   "gzcjdx"
+  ]
+ },
+ {
+  "name": "赣南师范大学",
+  "city": "赣州市",
+  "province": "江西省",
+  "authority": "江西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "gannanshifandaxue",
+   "gnsfdx"
+  ]
+ },
+ {
+  "name": "辽宁中医药大学",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中西医结合"
+  ],
+  "search": [
+   "liaoningzhongyiyaodaxue",
+   "lnzyydx"
+  ]
+ },
+ {
+  "name": "辽宁工业大学",
+  "city": "锦州市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "控制科学与工程"
+  ],
+  "search": [
+   "liaoninggongyedaxue",
+   "lngydx"
+  ]
+ },
+ {
+  "name": "辽宁工程技术大学",
+  "city": "阜新市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程"
+  ],
+  "search": [
+   "liaoninggongchengjishudaxue",
+   "lngcjsdx"
+  ]
+ },
+ {
+  "name": "辽宁师范大学",
+  "city": "大连市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "心理学",
+   "教育学"
+  ],
+  "search": [
+   "liaoningshifandaxue",
+   "lnsfdx"
+  ]
+ },
+ {
+  "name": "辽宁石油化工大学",
+  "city": "抚顺市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "liaoningshiyouhuagongdaxue",
+   "lnsyhgdx"
+  ]
+ },
+ {
+  "name": "辽宁科技大学",
+  "city": "鞍山市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "liaoningkejidaxue",
+   "lnkjdx"
+  ]
+ },
+ {
+  "name": "遵义医科大学",
+  "city": "遵义市",
+  "province": "贵州省",
+  "authority": "贵州省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "药学"
+  ],
+  "search": [
+   "zunyiyikedaxue",
+   "zyykdx"
+  ]
+ },
+ {
+  "name": "郑州轻工业大学",
+  "city": "郑州市",
+  "province": "河南省",
+  "authority": "河南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "食品科学与工程"
+  ],
+  "search": [
+   "zhengzhouqinggongyedaxue",
+   "zzqgydx"
+  ]
+ },
+ {
+  "name": "重庆交通大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "交通运输工程",
+   "土木工程",
+   "水利工程"
+  ],
+  "search": [
+   "chongqingjiaotongdaxue",
+   "cqjtdx"
+  ]
+ },
+ {
+  "name": "重庆医科大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "chongqingyikedaxue",
+   "cqykdx"
+  ]
+ },
+ {
+  "name": "重庆工商大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学"
+  ],
+  "search": [
+   "chongqinggongshangdaxue",
+   "cqgsdx"
+  ]
+ },
+ {
+  "name": "重庆师范大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学",
+   "数学"
+  ],
+  "search": [
+   "chongqingshifandaxue",
+   "cqsfdx"
+  ]
+ },
+ {
+  "name": "重庆理工大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理"
+  ],
+  "search": [
+   "chongqingligongdaxue",
+   "cqlgdx"
+  ]
+ },
+ {
+  "name": "重庆邮电大学",
+  "city": "重庆市",
+  "province": "重庆市",
+  "authority": "重庆市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "信息与通信工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "chongqingyoudiandaxue",
+   "cqyddx"
+  ]
+ },
+ {
+  "name": "锦州医科大学",
+  "city": "锦州市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学"
+  ],
+  "search": [
+   "jinzhouyikedaxue",
+   "jzykdx"
+  ]
+ },
+ {
+  "name": "长春中医药大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "changchunzhongyiyaodaxue",
+   "cczyydx"
+  ]
+ },
+ {
+  "name": "长春工业大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术",
+   "机械工程"
+  ],
+  "search": [
+   "changchungongyedaxue",
+   "ccgydx"
+  ]
+ },
+ {
+  "name": "长春师范大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "教育学",
+   "马克思主义理论"
+  ],
+  "search": [
+   "changchunshifandaxue",
+   "ccsfdx"
+  ]
+ },
+ {
+  "name": "长春理工大学",
+  "city": "长春市",
+  "province": "吉林省",
+  "authority": "吉林省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "光学工程"
+  ],
+  "search": [
+   "changchunligongdaxue",
+   "cclgdx"
+  ]
+ },
+ {
+  "name": "长江大学",
+  "city": "荆州市",
+  "province": "湖北省",
+  "authority": "湖北省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "地质资源与地质工程"
+  ],
+  "search": [
+   "changjiangdaxue",
+   "cjdx"
+  ]
+ },
+ {
+  "name": "长沙理工大学",
+  "city": "长沙市",
+  "province": "湖南省",
+  "authority": "湖南省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "changshaligongdaxue",
+   "cslgdx"
+  ]
+ },
+ {
+  "name": "陕西中医药大学",
+  "city": "咸阳市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中医学",
+   "中药学"
+  ],
+  "search": [
+   "shanxizhongyiyaodaxue",
+   "sxzyydx"
+  ]
+ },
+ {
+  "name": "陕西科技大学",
+  "city": "西安市",
+  "province": "陕西省",
+  "authority": "陕西省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "轻工技术与工程"
+  ],
+  "search": [
+   "shanxikejidaxue",
+   "sxkjdx"
+  ]
+ },
+ {
+  "name": "集美大学",
+  "city": "厦门市",
+  "province": "福建省",
+  "authority": "福建省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "水产",
+   "食品科学与工程"
+  ],
+  "search": [
+   "jimeidaxue",
+   "jmdx"
+  ]
+ },
+ {
+  "name": "青岛农业大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "兽医学",
+   "农业工程"
+  ],
+  "search": [
+   "qingdaonongyedaxue",
+   "qdnydx"
+  ]
+ },
+ {
+  "name": "青岛大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "基础医学",
+   "材料科学与工程",
+   "物理学",
+   "生物学",
+   "管理科学与工程",
+   "系统科学",
+   "纺织科学与工程",
+   "计算机科学与技术"
+  ],
+  "search": [
+   "qingdaodaxue",
+   "qddx"
+  ]
+ },
+ {
+  "name": "青岛理工大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "土木工程"
+  ],
+  "search": [
+   "qingdaoligongdaxue",
+   "qdlgdx"
+  ]
+ },
+ {
+  "name": "青岛科技大学",
+  "city": "青岛市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "化学工程与技术"
+  ],
+  "search": [
+   "qingdaokejidaxue",
+   "qdkjdx"
+  ]
+ },
+ {
+  "name": "青海师范大学",
+  "city": "西宁市",
+  "province": "青海省",
+  "authority": "青海省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "计算机科学与技术"
+  ],
+  "search": [
+   "qinghaishifandaxue",
+   "qhsfdx"
+  ]
+ },
+ {
+  "name": "首都体育学院",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "体育学"
+  ],
+  "search": [
+   "shoudutiyuxueyuan",
+   "sdtyxy"
+  ]
+ },
+ {
+  "name": "首都医科大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "临床医学",
+   "护理学"
+  ],
+  "search": [
+   "shouduyikedaxue",
+   "sdykdx"
+  ]
+ },
+ {
+  "name": "首都经济贸易大学",
+  "city": "北京市",
+  "province": "北京市",
+  "authority": "北京市",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "工商管理",
+   "应用经济学",
+   "统计学"
+  ],
+  "search": [
+   "shoudujingjimaoyidaxue",
+   "sdjjmydx"
+  ]
+ },
+ {
+  "name": "鲁东大学",
+  "city": "烟台市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "ludongdaxue",
+   "lddx"
+  ]
+ },
+ {
+  "name": "鲁迅美术学院",
+  "city": "沈阳市",
+  "province": "辽宁省",
+  "authority": "辽宁省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "美术学"
+  ],
+  "search": [
+   "luxunmeishuxueyuan",
+   "lxmsxy"
+  ]
+ },
+ {
+  "name": "黑龙江中医药大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "中药学"
+  ],
+  "search": [
+   "heilongjiangzhongyiyaodaxue",
+   "hljzyydx"
+  ]
+ },
+ {
+  "name": "黑龙江八一农垦大学",
+  "city": "大庆市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "兽医学",
+   "农业工程",
+   "食品科学与工程"
+  ],
+  "search": [
+   "heilongjiangbayinongkendaxue",
+   "hljbynkdx"
+  ]
+ },
+ {
+  "name": "黑龙江大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "外国语言文学"
+  ],
+  "search": [
+   "heilongjiangdaxue",
+   "hljdx"
+  ]
+ },
+ {
+  "name": "黑龙江科技大学",
+  "city": "哈尔滨市",
+  "province": "黑龙江省",
+  "authority": "黑龙江省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "安全科学与工程"
+  ],
+  "search": [
+   "heilongjiangkejidaxue",
+   "hljkjdx"
+  ]
+ },
+ {
+  "name": "齐鲁工业大学",
+  "city": "济南市",
+  "province": "山东省",
+  "authority": "山东省",
+  "tags": [],
+  "disciplines": [],
+  "featured": [
+   "轻工技术与工程"
+  ],
+  "search": [
+   "qilugongyedaxue",
+   "qlgydx"
+  ]
+ }
+]

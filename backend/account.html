@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{% if user %}我的账号{% elif join %}受邀注册{% else %}登录{% endif %} · 研面 AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fc url('/campus.png') center top / max(105%,1300px) auto no-repeat;color:#19223b;font:15px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(92%,440px);margin:clamp(40px,9vh,100px) auto 50px}
+main.admin{width:min(92%,660px)}
+header{display:flex;align-items:center;justify-content:center;gap:10px;font:800 29px/1 "Microsoft YaHei","PingFang SC",sans-serif;margin:0 auto 28px}
+b,a{color:#5154e7}
+section{background:white;padding:clamp(22px,4vw,38px);border-radius:22px;box-shadow:0 12px 46px #19223b12}
+h1{font-size:24px;margin:0 0 14px;overflow-wrap:anywhere}
+h2{margin:26px 0 12px;font-size:18px}
+p,small{color:#52627e;font-size:14px}
+label{display:block;font-weight:600;margin:14px 0}
+input{display:block;width:100%;font:inherit;color:inherit;margin:5px 0 0;padding:11px 14px;border:1px solid #d1d9eb;border-radius:10px;background:#fafbff}
+:focus-visible{outline:3px solid #a4afff;outline-offset:2px}
+button,a{cursor:pointer;transition:background .2s;font:inherit;font-weight:600;text-decoration:none}
+button{border:none;background:#eef0ff;color:#4244c9;border-radius:9px;padding:8px 13px}
+button:hover{background:#e3e6ff}
+.primary{display:block;background:#5154e7;color:white;text-align:center;border-radius:10px;width:100%;padding:12px;margin:20px 0 14px}
+.primary:hover{background:#4244c9}
+[role=alert]{color:#b12f47}
+footer{text-align:center;margin-top:18px}
+aside{margin-top:24px;padding-top:16px;border-top:1px solid #e2e7f1;font-size:13px;color:#52627e}
+aside summary{cursor:pointer}
+code{display:block;overflow-wrap:anywhere;background:#eef0ff;padding:14px;font-size:18px;user-select:all}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;border-bottom:1px solid #e2e7f1;padding:9px 0}
+td:first-child{overflow-wrap:anywhere;max-width:140px}td:last-child,th:last-child{text-align:right}
+</style>
+<main class="{{ 'admin' if user and user[2] else '' }}">
+<header><svg width="43" height="43" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#5154e7"/><path fill="white" d="M4 16.2 20 8l16 8.2-16 8.1ZM10 21.5v6q10 7 20 0v-6l-10 5Z"/></svg><span>研面 <b>AI</b></span></header>
+<section>
+{% if user %}
+<div class="row"><h1>{{user[1]}}{% if user[2] %} · 管理员{% endif %}</h1><form action="/logout" method="post"><button>退出登录</button></form></div>
+<a class="primary" href="/">进入面试准备</a>
+<a href="/history">我的面试记录 →</a>
+{% if user[2] %}
+<h2>邀请同学</h2>
+<p>每个邀请码可注册一个账号，48 小时内有效。受邀用户共用你的模型额度。</p>
+<form class="row" method="post"><button name="action" value="invite">生成邀请码</button><button name="action" value="revoke">撤销所有未使用的邀请码</button></form>
+{% if code %}<p>请复制下方邀请码，私下发给一位同学。离开此页后无法再次查看。</p><code>{{code}}</code>{% endif %}
+<h2>成员与用量</h2>
+<table><thead><tr><th>账号</th><th>今日模型请求</th><th>操作</th></tr></thead>
+<tbody>{% for id,name,admin,active,calls in rows %}
+<tr><td>{{name}}</td><td>{{calls}} 次</td><td>{% if admin %}管理员{% else %}
+<form method="post"><input type="hidden" name="uid" value="{{id}}"><button name="action" value="{{'disable' if active else 'enable'}}">{{'停用' if active else '启用'}}</button></form>{% endif %}</td></tr>
+{% endfor %}</tbody></table>
+<p>按北京时间计数，包含重试和失败的请求。一次面试会发出多次请求，实际费用以模型服务商账单为准。</p>
+{% endif %}
+{% else %}
+<h1>{{'创建面试账号' if join else '登录研面 AI'}}</h1>
+{% if error %}<p role="alert">{{error}}</p>{% endif %}
+<form method="post">
+{% if join %}<label>邀请码<input name="code" required maxlength="128" autocomplete="off" placeholder="输入管理员给你的一次性邀请码"></label>{% endif %}
+<label>账号<input name="name" value="{{name}}" required minlength="3" maxlength="32" autocomplete="username" placeholder="{{'3 至 32 个字符，不含空格' if join else '输入账号'}}"></label>
+<label>密码<input name="password" required type="password" minlength="10" maxlength="128" autocomplete="{{'new-password' if join else 'current-password'}}" placeholder="{{'至少 10 个字符' if join else '输入密码'}}"></label>
+<button class="primary">{{'注册并登录' if join else '登录'}}</button>
+</form>
+<footer>{% if join %}已有账号？ <a href="/login">返回登录</a>{% else %}第一次使用？ <a href="/join">用邀请码注册</a>{% endif %}</footer>
+{% endif %}
+<aside><details {% if join %}open{% endif %}><summary>材料、录音和面试记录如何处理？</summary>
+上传文件和录音会传到香港服务器解析、转写。原文件与录音不写入面试记录。预审和面试用到的文字会发送给 RayinAI。材料、对话和报告保存在服务器，可在面试记录页删除。请先去除姓名、联系方式和保密内容，使用公共电脑后请退出登录。</details></aside>
+</section></main></html>

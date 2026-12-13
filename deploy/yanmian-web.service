@@ -1,0 +1,20 @@
+[Unit]
+Description=YanMian Next.js
+After=network-online.target
+
+[Service]
+User=yanweb
+Group=yanweb
+WorkingDirectory=/opt/yanmian/current/frontend
+Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1
+ExecStart=/opt/yanmian/node/bin/node node_modules/next/dist/bin/next start --hostname 127.0.0.1 --port 18611
+Restart=on-failure
+RestartSec=4
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/yanmian/current/frontend/.next/cache
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
