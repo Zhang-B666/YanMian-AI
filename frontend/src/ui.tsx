@@ -4,6 +4,7 @@ import { useExample } from "@/demoContext";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
   CircleHelp,
+  Target,
   History,
   LoaderCircle,
   MessagesSquare,
@@ -76,9 +77,11 @@ export function Brand() {
 export function Header({
   history = false,
   directory = false,
+  practice = false,
 }: {
   history?: boolean;
   directory?: boolean;
+  practice?: boolean;
 }) {
   const [help, set] = useState(false);
   const demo = useExample();
@@ -88,9 +91,16 @@ export function Header({
       <div className="wrap row">
         <Brand />
         <nav>
-          <Link className={!history && !directory ? "active" : ""} href="/">
+          <Link
+            className={!history && !directory && !practice ? "active" : ""}
+            href="/"
+          >
             <MessagesSquare />
             模拟面试
+          </Link>
+          <Link className={practice ? "active" : ""} href="/practice">
+            <Target />
+            专项重练
           </Link>
           <Link className={directory ? "active" : ""} href="/schools">
             <Landmark />

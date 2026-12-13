@@ -1,11 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import {
-  ArrowRight,
-  CalendarCheck,
-  ChevronRight,
-  ListRestart,
-} from "lucide-react";
+import { ChevronRight, ListRestart } from "lucide-react";
 import { api, error } from "./lib";
 import { useExample } from "./demoContext";
 import { Notice } from "./ui";
@@ -24,7 +19,7 @@ export type Exercise = {
   passed: boolean | null;
 };
 const tabs = { due: "待练", later: "已安排", done: "已完成" };
-export function Practice({ compact = false }: { compact?: boolean }) {
+export function Practice({ standalone = false }: { standalone?: boolean }) {
   const demo = useExample();
   const [items, set] = useState<Exercise[] | undefined>(demo?.practice);
   const [tab, select] = useState<Exercise["status"]>();
@@ -55,47 +50,33 @@ export function Practice({ compact = false }: { compact?: boolean }) {
       document.removeEventListener("visibilitychange", visible);
     };
   }, [demo]);
-  if (msg && !compact) return <Notice msg={"无法读取重练清单。" + msg} />;
-  if (!items?.length) return null;
-  const due = items.filter((x) => x.status === "due");
+  if (msg) return <Notice msg={"无法读取重练清单。" + msg} />;
+  if (!items?.length)
+    return standalone ? (
+      <section className="card practiceDesk">
+        <h2>
+          <ListRestart />
+          面试原题重练
+        </h2>
+        <p>
+          {items
+            ? "完成一次模拟面试后，待加强的原题会出现在这里。也可以在面试记录里选任意已答题重练。"
+            : "正在读取重练清单…"}
+        </p>
+      </section>
+    ) : null;
   const current = tab ?? items[0].status;
   const list = items.filter((x) => x.status === current);
   const link = (x: Exercise) =>
     demo
       ? "#retry-" + x.turn_index
       : "/report/" + x.session_id + "?retry=" + x.turn_index;
-  if (compact) {
-    const first = due[0];
-    return (
-      <a className="continuePractice" href={first ? link(first) : "/history"}>
-        <CalendarCheck />{" "}
-        {first ? (
-          <>
-            <strong>待练 {due.length} 题</strong>
-            <span>
-              {first.topic} · {first.school}
-            </span>
-            <b>继续重练</b>
-          </>
-        ) : (
-          <>
-            <strong>今日练习已完成</strong>
-            <span>
-              {items[0].next_date && "下次复习 " + items[0].next_date}
-            </span>
-            <b>查看清单</b>
-          </>
-        )}
-        <ArrowRight />
-      </a>
-    );
-  }
   return (
     <section className="card practiceDesk">
       <div className="row spread">
         <h2>
           <ListRestart />
-          重练清单
+          {standalone ? "面试原题重练" : "重练清单"}
         </h2>
         <div className="row">
           {(Object.keys(tabs) as Exercise["status"][]).map((k) => (

@@ -6,6 +6,10 @@ import { useExample } from "@/demoContext";
 import { useState, useEffect } from "react";
 import {
   Headphones,
+  Speech,
+  BookOpen,
+  Languages,
+  Target as TargetIcon,
   Flame,
   Feather,
   Scale,
@@ -262,6 +266,35 @@ export default function Home() {
             </div>
           ) : (
             <>
+              <section className="trainLinks" aria-label="专项重练">
+                <Link href="/practice" className="trainTitle">
+                  <span>
+                    <TargetIcon />
+                    专项重练
+                  </span>
+                  <small>
+                    全部练习与记录 <ChevronRight />
+                  </small>
+                </Link>
+                {[
+                  { name: "自我介绍", icon: Speech },
+                  { name: "专业基础", icon: BookOpen },
+                  { name: "英语表达", icon: Languages },
+                  { name: "报考动机", icon: TargetIcon },
+                ].map(({ name, icon: Icon }) => (
+                  <Link
+                    key={name}
+                    href={"/practice?topic=" + encodeURIComponent(name)}
+                    prefetch={false}
+                  >
+                    <i>
+                      <Icon />
+                    </i>
+                    {name}
+                    <ChevronRight />
+                  </Link>
+                ))}
+              </section>
               <section className="popular">
                 <div className="row spread">
                   <h2>热门院校</h2>

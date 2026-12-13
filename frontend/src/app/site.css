@@ -1078,3 +1078,162 @@ i.seal {
     padding: 6px 9px;
   }
 }
+
+.homepage:has(.reception) {
+  background: linear-gradient(180deg, #e1f2ff 0, #f4f9ff 62%, #f3f8fe 100%);
+  padding-bottom: 46px;
+}
+.homepage:has(.reception):after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  z-index: -1;
+  pointer-events: none;
+  height: clamp(240px, 19vw, 420px);
+  background: url(/lakeside.svg) center bottom/100% 100% no-repeat;
+}
+.trainLinks {
+  display: grid;
+  grid-template-columns: 1.05fr repeat(4, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding: 16px 18px;
+  margin-top: 20px;
+  border-radius: 19px;
+  background: linear-gradient(100deg, #e4e9ff, #ffffff 34%, #fbfdff);
+  border: 1px solid #dbe4f7;
+  box-shadow: 0 8px 28px #3a5f9c09;
+}
+.trainLinks a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  transition:
+    background 0.16s,
+    color 0.16s;
+}
+.trainLinks a:hover {
+  background: #edf1ff;
+  color: #4047d9;
+}
+.trainLinks .trainTitle {
+  flex-direction: column;
+  align-items: start;
+  gap: 4px;
+  padding-block: 3px;
+}
+.trainTitle span,
+.trainTitle small {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.trainTitle span {
+  font-size: 19px;
+}
+.trainTitle span svg.lucide {
+  color: #4c55e8;
+  width: 22px;
+  height: 22px;
+}
+.trainTitle small {
+  gap: 0;
+  font-size: 13px;
+  color: #555dc9;
+}
+.trainLinks a > svg.lucide {
+  margin-left: auto;
+  color: #a2b0c9;
+  width: 16px;
+}
+.trainLinks i {
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: #eaeaff;
+  color: #5a55c6;
+  width: 38px;
+  height: 38px;
+}
+.trainLinks i svg.lucide {
+  width: 21px;
+  height: 21px;
+}
+.trainLinks a:nth-child(3) i {
+  background: #ddf6f2;
+  color: #11867a;
+}
+.trainLinks a:nth-child(4) i {
+  background: #e3f0ff;
+  color: #336fc4;
+}
+.trainLinks a:nth-child(5) i {
+  background: #fff0e2;
+  color: #c07327;
+}
+.homepage .popular {
+  margin-top: 24px;
+}
+.homepage .popular .spread {
+  margin-bottom: 14px;
+}
+.homepage .schoolCards {
+  min-height: 84px;
+}
+.homepage .schoolCard {
+  padding: 16px 18px;
+}
+@media (min-width: 1020px) {
+  .homepage:has(.reception) .welcome {
+    height: clamp(175px, calc(100vh - 750px), 270px);
+    gap: 12px;
+  }
+  .homepage:has(.reception) .skyline {
+    height: clamp(450px, 35vw, 745px);
+  }
+}
+@media (max-width: 1100px) {
+  .trainLinks a {
+    padding-inline: 6px;
+    gap: 6px;
+  }
+  .trainLinks a > svg.lucide {
+    display: none;
+  }
+  .site nav {
+    gap: 18px;
+    margin-left: 30px;
+  }
+}
+@media (max-width: 900px) {
+  .trainLinks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .trainLinks .trainTitle {
+    grid-column: 1/-1;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wrap.content,
+  .wrap.prep,
+  .homepage .homeWidth {
+    animation: arrive 0.19s ease-out;
+  }
+  @keyframes arrive {
+    from {
+      opacity: 0.74;
+      translate: 0 4px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+}

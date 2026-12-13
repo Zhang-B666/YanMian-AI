@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 310" fill="none">
+<defs>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#e4f4ff"/><stop offset="1" stop-color="#d6e6fd"/></linearGradient>
+<linearGradient id="shore" x2="0" y2="1"><stop stop-color="#97bfdb"/><stop offset="1" stop-color="#c1daec"/></linearGradient>
+<g id="willow" stroke="#91b6ca" stroke-width="2" stroke-linecap="round">
+<path d="M0 0Q-5 -25 1 -62M-2 -25l-12 -18M-2 -32l14 -20"/>
+<g fill="#b8dbd9" stroke="none"><ellipse cx="-10" cy="-57" rx="13" ry="24"/><ellipse cy="-70" rx="14" ry="28"/><ellipse cx="10" cy="-54" rx="12" ry="22"/></g></g>
+<g id="forest"><use href="#willow" transform="translate(5) scale(1.25)"/><use href="#willow" transform="translate(35) scale(.88)"/><use href="#willow" transform="translate(56) scale(.64)"/><use href="#willow" transform="translate(81) scale(.95)"/></g>
+<g id="arch" fill="#afcae7"><path fill-rule="evenodd" d="M0 0V-51H92V0H81V-24a10 10 0 0 0-20 0V0H59V-31a13 13 0 0 0-26 0V0H31V-24a10 10 0 0 0-20 0V0Z"/><path d="M-7 -55q15 4 23 -7h60q8 11 23 7l-6 5H-1zM18 -65q7 3 15 -6h26q8 9 15 6l-2 5H20z"/><path d="M-5 0h102v4H-5z"/></g>
+<g id="pavilion" fill="#a4c4df">
+<path d="M0 0v-52h110V0M-8 -53h126l-8 -6H0zM30 -59v-12h50v12M32 -73q0 -20 23 -25q23 5 23 25zM53 -95v-12h4v12"/>
+<path stroke="#e5eef9" stroke-width="5" stroke-dasharray="6 6" d="M10 -40h94M10 -30h94M10 -16h94M10 -6h94"/><path d="M38 0v-40h34V0M29 -41l26 -11 26 11z"/><path stroke="#f4f8fd" stroke-width="4" d="M42 -38V0M50 -38V0M60 -38V0M68 -38V0"/>
+</g>
+<g id="bank"><path fill="#c3dfec" d="M0 100Q72 40 161 125T440 170Q613 142 840 193V219H0Z"/><path fill="url(#shore)" opacity=".58" d="M0 140Q53 127 124 159T302 187Q434 165 666 219H0Z"/></g>
+</defs>
+<g opacity=".66"><use href="#bank"/><use href="#bank" transform="translate(1680) scale(-1 1)"/></g>
+<path fill="url(#lake)" d="M0 212h1680v98H0z"/>
+<g opacity=".84"><use href="#arch" x="113" y="212"/><use href="#forest" x="8" y="213"/><use href="#forest" transform="translate(230 212) scale(.59)"/><use href="#pavilion" x="1460" y="212"/><use href="#forest" transform="translate(1680 214) scale(-1.25 1.25)"/><use href="#forest" transform="translate(1482 213) scale(-.8 .8)"/></g>
+<g stroke-linecap="round"><path d="M0 214h382m908 0h390" stroke="#c6daec" stroke-width="5"/><path stroke="white" stroke-width="2.4" opacity=".91" d="M3 227h90m20 0h64M24 240h120m39 0h44M64 255h42m28 0h85M0 268h77m122 16h105m1080 -53h104m21 0h56m55 0h62m-245 15h148m31 0h41m-153 16h142m-34 14h80M295 251h101m880 22h120M500 302h204m357 -8h114"/></g></svg>

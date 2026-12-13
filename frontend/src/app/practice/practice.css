@@ -1,0 +1,120 @@
+.training {
+  max-width: 1080px;
+}
+body:has(.training) {
+  background:
+    linear-gradient(180deg, #e6f1ff00, #f4f7fd 395px),
+    url(/campus.webp) center top/100% auto no-repeat,
+    #f4f7fd;
+}
+.training .trainingBoard {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+.training .topicMenu {
+  background: #f5f7ff;
+  padding: 26px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-right: 1px solid #e1e6f3;
+}
+.topicMenu button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 22px;
+  border-radius: 12px;
+  color: #435479;
+  font-weight: 550;
+}
+.topicMenu button:hover {
+  background: #ebeeff;
+}
+.topicMenu button[aria-pressed="true"] {
+  color: white;
+  background: #505bea;
+  box-shadow: 0 7px 18px #4248ca1c;
+}
+.training .workspace {
+  display: grid;
+  gap: 18px;
+  padding: 30px 36px;
+  min-width: 0;
+}
+.training .workspace strong {
+  color: var(--blue);
+}
+.training .workspace h2 {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #162444;
+  display: block;
+}
+.training .workspace textarea {
+  line-height: 1.75;
+  background: #fafbff;
+  font-size: 16px;
+  padding: 15px;
+  resize: vertical;
+}
+.training .workspace textarea.ownQuestion {
+  min-height: 70px;
+}
+.practiceActions,
+.practiceActions > div {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.practiceResult {
+  padding: 16px 20px;
+  line-height: 1.8;
+  background: #ecf5ff;
+  color: #304b72;
+  border-radius: 12px;
+}
+.training .archive h2,
+.training .practiceDesk h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 19px;
+}
+.training .archive h2 svg {
+  color: var(--blue);
+}
+.training .archive h2 {
+  margin-bottom: 14px;
+}
+.archive details strong {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.archive details p {
+  line-height: 1.85;
+  margin: 12px 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.archive summary span {
+  color: var(--blue);
+  font-size: 14px;
+}
+@media (max-width: 850px) {
+  .training .trainingBoard {
+    display: block;
+  }
+  .training .topicMenu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+  .topicMenu button {
+    padding: 10px;
+  }
+  .training .workspace {
+    padding: 22px;
+  }
+}

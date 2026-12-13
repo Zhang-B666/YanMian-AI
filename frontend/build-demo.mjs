@@ -17,6 +17,7 @@ mkdirSync("preview/public/badges", { recursive: true });
 for (const name of [
   "examiner.webp",
   "host.webp",
+  "lakeside.svg",
   "campus.webp",
   "recorder.js",
   "badges/fdu.webp",
