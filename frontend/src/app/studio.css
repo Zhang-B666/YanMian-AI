@@ -137,7 +137,7 @@
 .camera {
   position: absolute;
   inset: 0;
-  background: url("/examiner.png") center 18% / cover no-repeat;
+  background: url("/examiner.webp") center 18% / cover no-repeat;
 }
 .camera:after {
   position: absolute;
@@ -608,7 +608,7 @@
 .prepHost {
   background:
     linear-gradient(0deg, #0a1735fa, transparent 60%),
-    url(/examiner.png) center/cover;
+    url(/examiner.webp) center/cover;
   display: flex;
   align-items: end;
   padding: 30px;

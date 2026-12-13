@@ -1,5 +1,6 @@
 "use client";
-import { Practice } from "@/Practice";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { DeviceCheck } from "@/Devices";
 import { useExample } from "@/demoContext";
 import { useState, useEffect } from "react";
@@ -71,6 +72,7 @@ const blank: Target = {
 };
 export default function Home() {
   const demo = useExample();
+  const router = useRouter();
   const [checkDevices, setCheckDevices] = useState(false);
   const { schools, sources, problem } = useSchools();
   const [target, set] = useState(demo?.session.target ?? blank),
@@ -146,7 +148,7 @@ export default function Home() {
         major: target.major.trim(),
       }),
     );
-    location.assign("/materials");
+    router.push("/materials");
   }
   return (
     <>
@@ -160,10 +162,12 @@ export default function Home() {
           <p>一对一模拟复试，从你的自我介绍和材料出发</p>
         </section>
         <div className="homeWidth">
-          {!demo && <Practice compact />}
           <div className={demo ? "" : "reception"}>
             <form
               className="setup"
+              onFocus={() => {
+                if (!demo) router.prefetch("/materials");
+              }}
               onSubmit={(e) => {
                 e.preventDefault();
                 proceed();
@@ -267,10 +271,10 @@ export default function Home() {
                       换一批
                     </button>
                     <i className="divider" />
-                    <a className="row" href="/schools">
+                    <Link className="row" href="/schools">
                       全部院校
                       <ChevronRight />
-                    </a>
+                    </Link>
                   </div>
                 </div>
                 <SchoolCards schools={cards} select={open} />

@@ -436,7 +436,7 @@ export default function Review({
                 <i className="tile">
                   <FilePenLine />
                 </i>
-                一、材料怎么改
+                一、材料分析
               </h2>
               <p className="reportBrief">
                 {d.material_summary ||
@@ -480,7 +480,7 @@ export default function Review({
                   <i className="tile">
                     <MessagesSquare />
                   </i>
-                  二、面试怎么改
+                  二、面试分析
                 </h2>
                 <span className="scoreLabel">
                   综合评分 <strong>{d.scores.overall_score}</strong> / 100

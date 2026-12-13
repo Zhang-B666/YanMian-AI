@@ -1,4 +1,6 @@
 "use client";
+import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { useExample } from "@/demoContext";
 import { useState, useEffect, useRef } from "react";
 import {
@@ -101,6 +103,7 @@ function choosePages(file: Pending) {
   return file.parts.filter((x) => pages.has(x.page));
 }
 export default function Prep() {
+  const router = useRouter();
   const [progress, setProgress] = useState<PreparationState>();
   const [devices, check] = useState(false);
   const [pending, selectPages] = useState<Pending[]>([]);
@@ -316,7 +319,7 @@ export default function Prep() {
     try {
       if (session) {
         await api("start", { session_id: session });
-        location.assign("/interview/" + session);
+        router.push("/interview/" + session);
         return;
       }
       showOnly("全部");
@@ -364,7 +367,7 @@ export default function Prep() {
       <Header />
       <main className="wrap prep">
         <div className="materialTop">
-          <a
+          <Link
             className="row"
             href={demo ? "#target" : "/"}
             onClick={() => {
@@ -385,7 +388,7 @@ export default function Prep() {
           >
             <ArrowLeft />
             {demo ? "查看面试目标" : "修改面试目标"}
-          </a>
+          </Link>
           <h1>准备面试材料</h1>
         </div>
         <div className="prepGrid">

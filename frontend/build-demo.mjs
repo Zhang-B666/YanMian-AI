@@ -15,10 +15,11 @@ if (result.status !== 0)
   );
 mkdirSync("preview/public/badges", { recursive: true });
 for (const name of [
-  "examiner.png",
-  "campus.png",
+  "examiner.webp",
+  "host.webp",
+  "campus.webp",
   "recorder.js",
-  "badges/fdu.svg",
+  "badges/fdu.webp",
 ]) {
   copyFileSync("public/" + name, "preview/public/" + name);
 }

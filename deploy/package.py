@@ -70,23 +70,14 @@ config["scripts"] = {
     k: v for k, v in config["scripts"].items() if k in ("build", "start", "check")
 }
 assert config["scripts"]["build"] == "next build"
-config["scripts"]["postbuild"] = "node generate-webp.cjs"
-(stage / "frontend/generate-webp.cjs").write_text(
-    """const sharp = require("sharp");
-Promise.all(["campus", "examiner"].map(file =>
-    sharp("public/" + file + ".png").webp({quality: 84}).toFile("public/" + file + ".webp")
-)).catch(error => { console.error(error); process.exitCode = 1; });
-""",
-    encoding="utf8",
-)
 pkg.write_text(json.dumps(config, ensure_ascii=False, indent=2), encoding="utf8")
 # API routing is owned by Caddy. Do not retain a second route to the local API.
 (stage / "frontend/next.config.mjs").write_text(
-    "export default { poweredByHeader: false, devIndicators: false, experimental: { cpus: 1 } };\n",
+    (ROOT / 'frontend/next.config.mjs').read_text(encoding='utf8').split('  async rewrites()')[0].replace('cpus: 2','cpus: 1')+'};\n',
     encoding="utf8",
 )
 for f in (ROOT / "frontend/public").rglob("*"):
-    if f.is_file() and f.suffix in (".svg", ".png", ".js", ".webp", ".jpg", ".woff2"):
+    if f.is_file() and f.suffix in (".svg", ".js", ".webp", ".jpg", ".woff2"):
         copy(f.relative_to(ROOT))
 for f in (ROOT / "frontend/src").rglob("*"):
     if f.is_file() and f.suffix in (".ts", ".tsx", ".css", ".svg", ".json"):

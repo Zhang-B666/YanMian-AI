@@ -1,4 +1,5 @@
 "use client";
+import { useRouter } from "next/navigation";
 import { useExample } from "@/demoContext";
 import { useState, useEffect, useRef } from "react";
 import {
@@ -47,13 +48,29 @@ const seals: Record<string, string> = {
   西安交通大学: "xjtu",
 };
 export const featured = Object.keys(seals);
+// The public catalog has no account data. Share its in-flight request across routes.
+let cachedCatalog: Catalog | undefined;
+let pendingCatalog: Promise<Catalog> | undefined;
+function loadCatalog() {
+  return (pendingCatalog ??= api<Catalog>("schools")
+    .then((data) => (cachedCatalog = data))
+    .finally(() => {
+      pendingCatalog = undefined;
+    }));
+}
 export function useSchools() {
   const demo = useExample();
-  const [catalog, set] = useState<Catalog>({ schools: [], sources: {} }),
+  const [catalog, set] = useState<Catalog>(
+      cachedCatalog ?? { schools: [], sources: {} },
+    ),
     [problem, warn] = useState("");
   useEffect(() => {
     if (demo) return;
-    api<Catalog>("schools")
+    if (cachedCatalog) {
+      set(cachedCatalog);
+      return;
+    }
+    loadCatalog()
       .then(set)
       .catch((e) => warn(error(e)));
   }, [demo]);
@@ -61,10 +78,19 @@ export function useSchools() {
 }
 export function badge(s: string) {
   const file = seals[s]
-    ? seals[s] + ".svg"
+    ? seals[s] +
+      (["thu", "pku", "fdu", "sjtu"].includes(seals[s]) ? ".webp" : ".svg")
     : (extraSeals as Record<string, string>)[s];
   return file ? (
-    <img className="seal" alt="" src={"/badges/" + file} />
+    <img
+      loading="lazy"
+      decoding="async"
+      width="50"
+      height="50"
+      className="seal"
+      alt=""
+      src={"/badges/" + file}
+    />
   ) : (
     <i className="seal">
       <Landmark />
@@ -90,6 +116,7 @@ const clean = (v: string) =>
     .replaceAll("(", "（")
     .replaceAll(")", "）");
 export function exact(list: School[], q: string) {
+  if (!q.trim()) return;
   const value = clean(q);
   const match = list.find((s) => s.name === value);
   if (match) return match;
@@ -105,10 +132,11 @@ export function matching(list: School[], q: string) {
     .split(/[，,\s]+/)
     .filter(Boolean);
   if (!q.trim()) return list;
+  const needle = clean(q);
   const rank = (s: School) => {
     const names = [s.name, ...s.aliases, ...s.search].map(clean);
-    if (names.includes(clean(q))) return 0;
-    if (names.some((x) => x.includes(clean(q)))) return 1;
+    if (names.includes(needle)) return 0;
+    if (names.some((x) => x.includes(needle))) return 1;
     const line = [
       ...names,
       s.city,
@@ -413,6 +441,7 @@ export function SchoolCards({
   );
 }
 export function SchoolLibrary() {
+  const router = useRouter();
   const { schools, sources, problem } = useSchools();
   const [q, write] = useState(""),
     [area, locate] = useState(""),
@@ -427,7 +456,7 @@ export function SchoolLibrary() {
   );
   function choose(name: string) {
     sessionStorage.setItem("selectedSchool", name);
-    location.assign("/?select=1");
+    router.push("/?select=1");
   }
   return (
     <>

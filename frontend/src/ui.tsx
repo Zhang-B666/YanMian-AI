@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { useExample } from "@/demoContext";
 import * as Dialog from "@radix-ui/react-dialog";
 import {
@@ -52,7 +53,7 @@ export function Modal({
 export function Brand() {
   const demo = useExample();
   return (
-    <a
+    <Link
       className="row brand"
       href={demo ? "#target" : "/"}
       aria-label="研面 AI 首页"
@@ -69,7 +70,7 @@ export function Brand() {
         />
       </svg>
       研面 <span>AI</span>
-    </a>
+    </Link>
   );
 }
 export function Header({
@@ -87,18 +88,18 @@ export function Header({
       <div className="wrap row">
         <Brand />
         <nav>
-          <a className={!history && !directory ? "active" : ""} href="/">
+          <Link className={!history && !directory ? "active" : ""} href="/">
             <MessagesSquare />
             模拟面试
-          </a>
-          <a className={directory ? "active" : ""} href="/schools">
+          </Link>
+          <Link className={directory ? "active" : ""} href="/schools">
             <Landmark />
             院校库
-          </a>
-          <a className={history ? "active" : ""} href="/history">
+          </Link>
+          <Link className={history ? "active" : ""} href="/history">
             <History />
             面试记录
-          </a>
+          </Link>
         </nav>
         <button
           className="row help"
@@ -186,10 +187,10 @@ export function Notice({ msg }: { msg: string }) {
 }
 export function Back() {
   return (
-    <a href="/" className="link row">
+    <Link href="/" className="link row">
       <ArrowLeft />
       返回首页
-    </a>
+    </Link>
   );
 }
 export function Text({ text }: { text: string }) {

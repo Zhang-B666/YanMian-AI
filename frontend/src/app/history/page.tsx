@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import { Practice } from "@/Practice";
 import { useExample } from "@/demoContext";
 import { useEffect, useState } from "react";
@@ -40,10 +41,10 @@ export default function HistoryPage() {
       <main className="wrap content">
         <div className="row spread">
           <h1>面试记录</h1>
-          <a href={demo ? "#target" : "/"} className="primary">
+          <Link href={demo ? "#target" : "/"} className="primary">
             <Plus />
             {demo ? "重新演示" : "新建面试"}
-          </a>
+          </Link>
         </div>
         <Notice msg={msg} />
         <Practice key={list?.length} />
@@ -64,7 +65,7 @@ export default function HistoryPage() {
                 <i className="tile">
                   <GraduationCap />
                 </i>
-                <a
+                <Link
                   className="row spread"
                   href={
                     demo
@@ -92,7 +93,7 @@ export default function HistoryPage() {
                     {done ? "查看复盘" : prep ? "查看预审" : "继续面试"}
                     <ChevronRight />
                   </span>
-                </a>
+                </Link>
                 {!demo && (
                   <button
                     className="icon"

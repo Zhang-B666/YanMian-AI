@@ -15,7 +15,7 @@ body:has(.homepage) {
   position: absolute;
   inset: 0 0 auto;
   z-index: -1;
-  background: url("/campus.png") center top/100% 100% no-repeat;
+  background: url("/campus.webp") center top/100% 100% no-repeat;
   height: clamp(405px, 33.333vw, 640px);
   mask-image: linear-gradient(#000 0%, #000 73%, transparent 99%);
   pointer-events: none;
@@ -904,7 +904,7 @@ i.seal {
       #0b172fe8 76%,
       #0b172f
     ),
-    url(/examiner.png) center 12% / auto 104% no-repeat #182240;
+    url(/host.webp) center 12% / cover no-repeat #182240;
   box-shadow: 0 14px 30px #293f6c16;
 }
 .hostCard > div {

@@ -50,8 +50,8 @@
 }
 .profFace {
   display: inline-block;
-  background-image: url("/examiner.png");
-  background-size: 524% auto;
+  background-image: url("/host.webp");
+  background-size: 196% auto;
   background-position:50% 4%;
   background-repeat: no-repeat;
 }
@@ -80,3 +80,4 @@
   padding: 6px 14px;
   justify-content: space-between;
 }
+
